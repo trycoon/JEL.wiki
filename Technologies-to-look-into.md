@@ -10,9 +10,14 @@ Technologies to look into and useful webpages.
 
 [Vert.x - Node.js-like server implemented in Java](http://vertx.io/)
 
+[Quartz Scheduler - could be used to schedule sampling of sensors.](http://quartz-scheduler.org/)
+
 ## Client
 
-### Misc
+### Development environment, automated build, unit testing
+[Yeoman](http://yeoman.io/)
+
+### Visual
 [Javascript library that could be used for graphs, drawing and modeling. Based upon SVG and vector graphics.](http://raphaeljs.com/)
 
 [Nice looking canvas gauges](http://www.wwvalue.com/web-design/jquery/pure-javascript-and-html5-canvas-gauge-canvgauge.html)
