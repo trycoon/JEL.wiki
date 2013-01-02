@@ -4,7 +4,7 @@ Technologies to look into and useful webpages.
 
 [Maxim 1-wire API for Java](http://www.maximintegrated.com/products/ibutton/software/1wire/1wire_api.cfm)
 
-[Java library for communicating with serialports](http://rxtx.qbang.org/wiki/index.php/Main_Page)
+[RXTX - Java library for communicating with serialports](http://rxtx.qbang.org/wiki/index.php/Main_Page)
 
 [OrientDB - Document based NoSQL database for Java](https://github.com/nuvolabase/orientdb/wiki)
 
