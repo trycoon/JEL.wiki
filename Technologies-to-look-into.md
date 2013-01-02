@@ -22,6 +22,8 @@ Technologies to look into and useful webpages.
 
 [Nice looking canvas gauges](http://www.wwvalue.com/web-design/jquery/pure-javascript-and-html5-canvas-gauge-canvgauge.html)
 
+[Bootstrap - Basic UI-style and components](http://twitter.github.com/bootstrap/)
+
 ### CSS
 [Nice looking CSS pattern - possible background?](http://lea.verou.me/css3patterns/#carbon-fibre)
 
@@ -29,7 +31,16 @@ Technologies to look into and useful webpages.
 
 [Lea Verou | CSS3 Secrets: 10 things you might not know about CSS3](http://www.youtube.com/watch?v=54wJkqG8jXE)
 
+[Modernizr - Client feature detection.](http://modernizr.com/)
+
 ### Javascript
+
+[RequireJS - Dynamic load javascript dependencies](http://requirejs.org/)
+
+[Backbone - Organizing javascript apps in a MVC-pattern.](http://backbonejs.org/)
+
+[Handlebars.js - View templating library.](http://handlebarsjs.com/)
+
 [JavaScript Module Pattern: In-Depth](http://www.adequatelygood.com/2010/3/JavaScript-Module-Pattern-In-Depth)
 
 [Namespacing in JavaScript](http://javascriptweblog.wordpress.com/2010/12/07/namespacing-in-javascript/)
