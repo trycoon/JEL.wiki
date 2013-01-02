@@ -1,4 +1,4 @@
-# Technologies to look into and useful webpages.
+Technologies to look into and useful webpages.
 
 ## Server
 
