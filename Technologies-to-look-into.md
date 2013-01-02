@@ -6,22 +6,25 @@ kjljl
 
 ## Client
 
-http://raphaeljs.com/
+### Misc
+[Javascript library that could be used for graphs, drawing and modeling. Based upon SVG and vector graphics.](http://raphaeljs.com/)
 
-http://www.wwvalue.com/web-design/jquery/pure-javascript-and-html5-canvas-gauge-canvgauge.html
+[Nice looking canvas gauges](http://www.wwvalue.com/web-design/jquery/pure-javascript-and-html5-canvas-gauge-canvgauge.html)
 
-http://lea.verou.me/css3patterns/#carbon-fibre
+### CSS
+[Nice looking CSS pattern - possible background?](http://lea.verou.me/css3patterns/#carbon-fibre)
 
-http://vimeo.com/channels/fronteers12/52882799
+[Lea Verou | More CSS secrets: Another 10 things you may not know about CSS](http://vimeo.com/channels/fronteers12/52882799)
 
-http://www.youtube.com/watch?v=54wJkqG8jXE
+[Lea Verou | CSS3 Secrets: 10 things you might not know about CSS3](http://www.youtube.com/watch?v=54wJkqG8jXE)
 
-http://www.adequatelygood.com/2010/3/JavaScript-Module-Pattern-In-Depth
+### Javascript
+[JavaScript Module Pattern: In-Depth](http://www.adequatelygood.com/2010/3/JavaScript-Module-Pattern-In-Depth)
 
-http://javascriptweblog.wordpress.com/2010/12/07/namespacing-in-javascript/
+[Namespacing in JavaScript](http://javascriptweblog.wordpress.com/2010/12/07/namespacing-in-javascript/)
 
-http://kangax.github.com/nfe/
+[Named function expressions demystified](http://kangax.github.com/nfe/)
 
-http://stackoverflow.com/questions/881515/javascript-namespace-declaration
+[Javascript Namespace Declaration](http://stackoverflow.com/questions/881515/javascript-namespace-declaration)
 
-http://coding.smashingmagazine.com/2012/11/05/writing-fast-memory-efficient-javascript/ http://kangax.github.com/nfe/
+[Writing Fast, Memory-Efficient JavaScript](http://coding.smashingmagazine.com/2012/11/05/writing-fast-memory-efficient-javascript/)
