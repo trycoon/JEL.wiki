@@ -2,15 +2,35 @@ Technologies to look into and useful webpages.
 
 ## Server
 
-[Maxim 1-wire API for Java](http://www.maximintegrated.com/products/ibutton/software/1wire/1wire_api.cfm)
+[KNX](http://en.wikipedia.org/wiki/KNX_(standard))
 
-[RXTX - Java library for communicating with serialports](http://rxtx.qbang.org/wiki/index.php/Main_Page)
+[KNX-hardware](http://www.smartahus.se/c_122/knx-smartahus/hager.aspx)
+
+[KNX@Home 2 - software](http://knxathome.fh-deggendorf.de/wiki-knxathome2/index.php/Main_Page)
+
+[Calimero - Java KNX API](http://calimero.sourceforge.net/)
+
+[EnOcean](http://en.wikipedia.org/wiki/EnOcean)
+
+[EnOcean - Java API](http://www.slideshare.net/pptofpiyu/en-ocean-java-api-istochnikov-chand-1?src=related_normal&rel=7480812)
+
+[PLC-bus](http://en.wikipedia.org/wiki/PLCBUS)
+
+[Z-wave for Raspberry Pi](http://www.raspberrypi.org/phpBB3/viewtopic.php?t=16603&p=225970)
 
 [OrientDB - Document based NoSQL database for Java](https://github.com/nuvolabase/orientdb/wiki)
 
 [Vert.x - Node.js-like server implemented in Java](http://vertx.io/)
 
 [Quartz Scheduler - could be used to schedule sampling of sensors.](http://quartz-scheduler.org/)
+
+### Hardware and sensor/bus-support
+
+[RXTX - Java library for communicating with serialports](http://rxtx.qbang.org/wiki/index.php/Main_Page)
+
+[Maxim 1-wire API for Java](http://www.maximintegrated.com/products/ibutton/software/1wire/1wire_api.cfm)
+
+
 
 ## Client
 
