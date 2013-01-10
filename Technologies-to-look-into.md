@@ -8,6 +8,10 @@ Technologies to look into and useful webpages.
 
 [Quartz Scheduler - could be used to schedule sampling of sensors.](http://quartz-scheduler.org/)
 
+http://www.9lessons.info/2011/07/login-with-google-account.html
+
+http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebook-account-on-gae-using-oauth
+
 ### Hardware and sensor/bus-support
 
 [RXTX - Java library for communicating with serialports](http://rxtx.qbang.org/wiki/index.php/Main_Page)
