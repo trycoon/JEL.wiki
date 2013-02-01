@@ -44,6 +44,8 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [Nice looking canvas gauges](http://www.wwvalue.com/web-design/jquery/pure-javascript-and-html5-canvas-gauge-canvgauge.html)
 
+[Make all icons as a font, for performance and scalable display](http://icomoon.io/#home)
+
 [Bootstrap - Basic UI-style and components](http://twitter.github.com/bootstrap/)
 
 ### CSS
