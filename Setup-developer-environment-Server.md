@@ -1,1 +1,1 @@
-gg
+# Howto setup a suitable development environment for the client-part of JEL
