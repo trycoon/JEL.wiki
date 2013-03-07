@@ -7,4 +7,4 @@ Welcome to the JEL wiki!
 ### For developers
 [Setup for client development](https://github.com/trycoon/JEL/wiki/Setup-developer-environment---Client)
 
-[Setup developer environment Server](https://github.com/trycoon/JEL/wiki/Setup-developer-environment-Server)
+[Setup for server development](https://github.com/trycoon/JEL/wiki/Setup-developer-environment-Server)
