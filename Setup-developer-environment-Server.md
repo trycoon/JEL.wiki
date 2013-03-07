@@ -1,1 +1,1 @@
-# Howto setup a suitable development environment for the client-part of JEL
+# Howto setup a suitable development environment for the server-part of JEL
