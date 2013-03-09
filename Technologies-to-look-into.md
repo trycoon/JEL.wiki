@@ -65,6 +65,12 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [Handlebars.js - View templating library.](http://handlebarsjs.com/)
 
+[l10n - Library for handeling internationalization] (https://github.com/eligrey/l10n.js/#readme)
+
+[Date.js Library for handeling dates and time] (http://datejs.com/)
+
+[More info on localisation] (http://coding.smashingmagazine.com/2012/07/18/12-commandments-software-localization/)
+
 [JavaScript Module Pattern: In-Depth](http://www.adequatelygood.com/2010/3/JavaScript-Module-Pattern-In-Depth)
 
 [Namespacing in JavaScript](http://javascriptweblog.wordpress.com/2010/12/07/namespacing-in-javascript/)
