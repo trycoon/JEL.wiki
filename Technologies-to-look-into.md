@@ -65,6 +65,8 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [Handlebars.js - View templating library.](http://handlebarsjs.com/)
 
+[Ember.js] (http://emberjs.com/) - MVC and template engine.
+
 [l10n - Library for handeling internationalization] (https://github.com/eligrey/l10n.js/#readme)
 
 [Date.js Library for handeling dates and time] (http://datejs.com/)
