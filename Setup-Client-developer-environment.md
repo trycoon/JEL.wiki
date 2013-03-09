@@ -1,8 +1,13 @@
 # Howto setup a suitable development environment for the client-part of JEL
 
-## [Sublime Text](http://www.sublimetext.com/)
+For the clientside of the application any texteditor will do, since all code in written in javascript, HTML and so forth. However basic [syntax highlightning](http://en.wikipedia.org/wiki/Syntax_highlighting) and other developer friendly features may aid and simplify codewriting you should probably go for a developer-oriented editor. Here are but a few suggestions:
 
-_Nice editor with support for HTML5, javascript, Less, Sass, and more..._
+## [Sublime Text](http://www.sublimetext.com/) (commercial)
+
+_Nice editor with support for HTML5, javascript, Less, Sass, and more...
+Costs a few bucks but it's well spent money. Just download and install, and you are set._
+
+Platforms: Linux, Mac OS X, Windows.
 
 ### To add Sublime application to Unity in Ubuntu
 Create the file /usr/share/applications/sublime_text.desktop and add the following content:
