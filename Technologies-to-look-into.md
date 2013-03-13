@@ -50,6 +50,8 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [Bootstrap - Basic UI-style and components](http://twitter.github.com/bootstrap/)
 
+[Avgrund.js - Trevlig modal javascriptbibliotek](http://labs.voronianski.com/jquery.avgrund.js/)
+
 ### CSS
 [Nice looking CSS pattern - possible background?](http://lea.verou.me/css3patterns/#carbon-fibre)
 
