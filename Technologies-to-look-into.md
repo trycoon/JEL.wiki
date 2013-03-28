@@ -12,7 +12,19 @@ http://www.9lessons.info/2011/07/login-with-google-account.html
 
 http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebook-account-on-gae-using-oauth
 
+[https://github.com/erezmazor/Zookie/blob/master/src/main/java/org/projectx/zookeeper/Speed4JMethodInterceptor.java](A Java method-interceptor)
+
+### REST API
+
+[http://publish.luisrei.com/articles/rest.html](How to build a REST-based API)
+
+[https://apigee.com/console](Apigee Console - Create and test your own API, and others)
+
+[https://blog.apigee.com/detail/restful_api_design_what_about_errors](Handle errors in a REST-based API)
+
 [Swagger] (https://developers.helloreverb.com/swagger/) - Document REST-based APIs.
+
+[http://blizzard.github.com/api-wow-docs/](Blizzards WoW REST-based API)
 
 ### Hardware and sensor/bus-support
 
