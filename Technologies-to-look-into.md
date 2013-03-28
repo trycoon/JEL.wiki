@@ -16,15 +16,15 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 ### REST API
 
-[http://publish.luisrei.com/articles/rest.html](How to build a REST-based API)
+[How to build a REST-based API](http://publish.luisrei.com/articles/rest.html)
 
-[https://apigee.com/console](Apigee Console - Create and test your own API, and others)
+[Apigee Console - Create and test your own API, and others](https://apigee.com/console)
 
-[https://blog.apigee.com/detail/restful_api_design_what_about_errors](Handle errors in a REST-based API)
+[Handle errors in a REST-based API](https://blog.apigee.com/detail/restful_api_design_what_about_errors)
 
 [Swagger] (https://developers.helloreverb.com/swagger/) - Document REST-based APIs.
 
-[http://blizzard.github.com/api-wow-docs/](Blizzards WoW REST-based API)
+[Blizzards WoW REST-based API](http://blizzard.github.com/api-wow-docs/)
 
 ### Hardware and sensor/bus-support
 
