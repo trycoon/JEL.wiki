@@ -8,3 +8,5 @@ Welcome to the JEL wiki!
 [Setup for client development](https://github.com/trycoon/JEL/wiki/Setup-developer-environment---Client)
 
 [Setup for server development](https://github.com/trycoon/JEL/wiki/Setup-developer-environment-Server)
+
+[REST-based API](https://github.com/trycoon/JEL/wiki/REST-api)
