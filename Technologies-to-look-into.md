@@ -28,6 +28,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 ### Hardware and sensor/bus-support
 
+[Getting Started with Java® SE Embedded on the Raspberry Pi](http://www.oracle.com/technetwork/articles/java/raspberrypi-1704896.html)
+
 [RXTX - Java library for communicating with serialports](http://rxtx.qbang.org/wiki/index.php/Main_Page)
 
 [Maxim 1-wire API for Java](http://www.maximintegrated.com/products/ibutton/software/1wire/1wire_api.cfm)
