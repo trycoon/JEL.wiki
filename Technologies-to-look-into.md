@@ -81,6 +81,8 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 ### Javascript
 
+[Intro.js - new features wizzard](http://usablica.github.io/intro.js/)
+
 [RequireJS - Dynamic load javascript dependencies](http://requirejs.org/)
 
 [Backbone - Organizing javascript apps in a MVC-pattern.](http://backbonejs.org/)
