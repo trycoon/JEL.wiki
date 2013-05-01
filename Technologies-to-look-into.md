@@ -6,8 +6,6 @@ Technologies to look into and useful webpages.
 
 [Vert.x - Node.js-like server implemented in Java](http://vertx.io/)
 
-[RESTful services in Vert.X](https://github.com/sha1n/juitar-vertx-jersey-2#readme)
-
 [Quartz Scheduler - could be used to schedule sampling of sensors.](http://quartz-scheduler.org/)
 
 http://www.9lessons.info/2011/07/login-with-google-account.html
@@ -20,6 +18,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [How to build a REST-based API](http://publish.luisrei.com/articles/rest.html)
 
+[RESTful services in Vert.X](https://github.com/sha1n/juitar-vertx-jersey-2#readme)
+
 [Apigee Console - Create and test your own API, and others](https://apigee.com/console)
 
 [Handle errors in a REST-based API](https://blog.apigee.com/detail/restful_api_design_what_about_errors)
@@ -30,7 +30,11 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 ### Hardware and sensor/bus-support
 
+[Open Home Control - Lot's of hardware for homeautomation, we must support this.](http://www.open-home-control.com/)
+
 [Getting Started with Java® SE Embedded on the Raspberry Pi](http://www.oracle.com/technetwork/articles/java/raspberrypi-1704896.html)
+
+[openHAB Raspberry Pi section](https://code.google.com/p/openhab/wiki/HardwareFAQ)
 
 [RXTX - Java library for communicating with serialports](http://rxtx.qbang.org/wiki/index.php/Main_Page)
 
