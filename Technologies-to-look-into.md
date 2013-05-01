@@ -6,6 +6,8 @@ Technologies to look into and useful webpages.
 
 [Vert.x - Node.js-like server implemented in Java](http://vertx.io/)
 
+[RESTful services in Vert.X](https://github.com/sha1n/juitar-vertx-jersey-2#readme)
+
 [Quartz Scheduler - could be used to schedule sampling of sensors.](http://quartz-scheduler.org/)
 
 http://www.9lessons.info/2011/07/login-with-google-account.html
