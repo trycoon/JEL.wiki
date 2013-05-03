@@ -1,5 +1,10 @@
 Technologies to look into and useful webpages.
 
+## Codingstyle
+[Google styleguide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
+
+[Google JSDoc](https://developers.google.com/closure/compiler/docs/js-for-compiler)
+
 ## Server
 
 [OrientDB - Document based NoSQL database for Java](https://github.com/nuvolabase/orientdb/wiki)
