@@ -61,6 +61,8 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [Z-wave for Raspberry Pi](http://www.raspberrypi.org/phpBB3/viewtopic.php?t=16603&p=225970)
 
+[Wireless connectivity](http://openenergymonitor.org/emon/node/271)
+
 ## Client
 
 ### Development environment, automated build, unit testing
