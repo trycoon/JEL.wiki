@@ -35,6 +35,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 ### Hardware and sensor/bus-support
 
+[USB to serial IC](http://www.ftdichip.com/Products/ICs/FT232R.htm)
+
 [Open Home Control - Lot's of hardware for homeautomation, we must support this.](http://www.open-home-control.com/)
 
 [Getting Started with Java® SE Embedded on the Raspberry Pi](http://www.oracle.com/technetwork/articles/java/raspberrypi-1704896.html)
