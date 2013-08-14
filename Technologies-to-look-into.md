@@ -75,6 +75,10 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [Nice looking canvas gauges](http://www.wwvalue.com/web-design/jquery/pure-javascript-and-html5-canvas-gauge-canvgauge.html)
 
+[Exempel på snyggt UI](http://demos.kendoui.com/dataviz/sparklines/index.html)
+
+[Exempel på mätare](http://demos.kendoui.com/dataviz/dashboards/car-dashboard.html)
+
 [Sidr - jQuery plugin for creating side menus](http://www.berriart.com/sidr/)
 
 [Graph libary] (http://www.chartjs.org)
