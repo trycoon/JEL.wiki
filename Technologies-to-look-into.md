@@ -5,6 +5,8 @@ Technologies to look into and useful webpages.
 
 [Google JSDoc](https://developers.google.com/closure/compiler/docs/js-for-compiler)
 
+[Git branching](http://nvie.com/posts/a-successful-git-branching-model/)
+
 ## Server
 
 [OrientDB - Document based NoSQL database for Java](https://github.com/nuvolabase/orientdb/wiki)
