@@ -92,6 +92,9 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 [Avgrund.js - Trevlig modal javascriptbibliotek](http://labs.voronianski.com/jquery.avgrund.js/)
 
 ### CSS
+
+[OOCSS - Object oriented CSS](http://coding.smashingmagazine.com/2011/12/12/an-introduction-to-object-oriented-css-oocss/)
+
 [Nice looking CSS pattern - possible background?](http://lea.verou.me/css3patterns/#carbon-fibre)
 
 [Lea Verou | More CSS secrets: Another 10 things you may not know about CSS](http://vimeo.com/channels/fronteers12/52882799)
