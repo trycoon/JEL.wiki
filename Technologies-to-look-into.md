@@ -7,6 +7,12 @@ Technologies to look into and useful webpages.
 
 [Git branching](http://nvie.com/posts/a-successful-git-branching-model/)
 
+## Browser support
+
+[HTML features supported by Chrome and other browsers](http://www.chromestatus.com/features)
+
+[Can I use it? - What HTML5 features can we use safely today?](http://caniuse.com/)
+
 ## Server
 
 [OrientDB - Document based NoSQL database for Java](https://github.com/nuvolabase/orientdb/wiki)
