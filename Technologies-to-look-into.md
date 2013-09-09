@@ -78,6 +78,14 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 ### Development environment, automated build, unit testing
 [Yeoman](http://yeoman.io/)
 
+### Angular.js
+
+[AngularJS Tutorial: Learn to Build Modern Web Apps](http://www.thinkster.io/pick/GUIDJbpIie/angularjs-tutorial-learn-to-build-modern-web-apps?utm_source=javascriptweekly&utm_medium=email#item-521e45b3fe0324d46b00005d)
+
+[Learn angularjs, 5 examples](http://tutorialzine.com/2013/08/learn-angularjs-5-examples/?utm_source=javascriptweekly&utm_medium=email)
+
+[The Angular way - Best practises](http://flippinawesome.org/2013/09/03/the-angular-way/?utm_source=javascriptweekly&utm_medium=email)
+
 ### Visual
 [Javascript library that could be used for graphs, drawing and modeling. Based upon SVG and vector graphics.](http://raphaeljs.com/)
 
