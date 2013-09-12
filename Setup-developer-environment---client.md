@@ -1,4 +1,4 @@
-# Here follows the steps I make to setup a complete developer environment in Linux Mint 15
+**Here follows the steps I make to setup a complete developer environment in Linux Mint 15**
 
 1. sudo apt-get update
 2. sudo apt-get install git-core curl build-essential openssl libssl-dev nodejs openjdk-7-jdk
