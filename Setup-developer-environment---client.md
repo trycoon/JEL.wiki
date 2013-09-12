@@ -6,3 +6,5 @@
 4. n stable
 5. npm install -g yo
 6. npm install -g generator-angular
+7. mkdir jel && cd jel
+8. git clone git://github.com/trycoon/JEL.git.
