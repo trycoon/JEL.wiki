@@ -73,6 +73,14 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [Wireless connectivity](http://openenergymonitor.org/emon/node/271)
 
+[Beagle box black](http://beagleboard.org/Products/BeagleBone%20Black)
+
+[Mars board](http://www.marsboard.com/)
+
+[Cubie Truck](http://cubieboard.org/)
+
+[Rikomagic MK802 II](http://www.cloudsto.com/component/virtuemart/rikomagic/rikomagic-mk802-ii-detail.html?Itemid=0)
+
 ## Client
 
 ### Development environment, automated build, unit testing
