@@ -94,6 +94,8 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [The Angular way - Best practises](http://flippinawesome.org/2013/09/03/the-angular-way/?utm_source=javascriptweekly&utm_medium=email)
 
+[Mock backend on Angular.js](http://www.opensourceconnections.com/2013/09/16/prototype-angular-uis-without-a-backend/?utm_source=javascriptweekly&utm_medium=email)
+
 ### Visual
 [Javascript library that could be used for graphs, drawing and modeling. Based upon SVG and vector graphics.](http://raphaeljs.com/)
 
@@ -105,7 +107,7 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [Sidr - jQuery plugin for creating side menus](http://www.berriart.com/sidr/)
 
-[Graph libary] (http://www.chartjs.org)
+[D3 - Data-Driven Documents] (http://d3js.org/)
 
 [Make all icons as a font, for performance and scalable display](http://icomoon.io/#home)
 
@@ -114,6 +116,8 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 [Avgrund.js - Trevlig modal javascriptbibliotek](http://labs.voronianski.com/jquery.avgrund.js/)
 
 ### CSS
+
+[Polymer - WebComponents polyfill](http://www.polymer-project.org/)
 
 [OOCSS - Object oriented CSS](http://coding.smashingmagazine.com/2011/12/12/an-introduction-to-object-oriented-css-oocss/)
 
@@ -125,17 +129,15 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [Modernizr - Client feature detection.](http://modernizr.com/)
 
+### Offline support
+
+[Application Cache is a Douchebag](http://alistapart.com/article/application-cache-is-a-douchebag)
+
 ### Javascript
 
 [Intro.js - new features wizzard](http://usablica.github.io/intro.js/)
 
 [RequireJS - Dynamic load javascript dependencies](http://requirejs.org/)
-
-[Backbone - Organizing javascript apps in a MVC-pattern.](http://backbonejs.org/)
-
-[Handlebars.js - View templating library.](http://handlebarsjs.com/)
-
-[Ember.js] (http://emberjs.com/) - MVC and template engine.
 
 [l10n - Library for handeling internationalization] (https://github.com/eligrey/l10n.js/#readme)
 
