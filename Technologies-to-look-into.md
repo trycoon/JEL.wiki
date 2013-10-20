@@ -115,6 +115,10 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [Avgrund.js - Trevlig modal javascriptbibliotek](http://labs.voronianski.com/jquery.avgrund.js/)
 
+[Odometer - Till elmätare?] (http://github.hubspot.com/odometer/)
+
+[DropZoneJs - Filuppladdningsmodul](http://www.dropzonejs.com/)
+
 ### CSS
 
 [Polymer - WebComponents polyfill](http://www.polymer-project.org/)
