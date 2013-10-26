@@ -99,6 +99,8 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 ### Visual
 [Javascript library that could be used for graphs, drawing and modeling. Based upon SVG and vector graphics.](http://raphaeljs.com/)
 
+[Snap - Successor to raphael.js](http://snapsvg.io/)
+
 [Nice looking canvas gauges](http://www.wwvalue.com/web-design/jquery/pure-javascript-and-html5-canvas-gauge-canvgauge.html)
 
 [Exempel på snyggt UI](http://demos.kendoui.com/dataviz/sparklines/index.html)
@@ -136,6 +138,8 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 ### Offline support
 
 [Application Cache is a Douchebag](http://alistapart.com/article/application-cache-is-a-douchebag)
+
+[Script easing offline support](http://github.hubspot.com/offline/docs/welcome)
 
 ### Javascript
 
