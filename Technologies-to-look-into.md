@@ -5,8 +5,6 @@ Technologies to look into and useful webpages.
 
 [Google JSDoc](https://developers.google.com/closure/compiler/docs/js-for-compiler)
 
-[Git branching](http://nvie.com/posts/a-successful-git-branching-model/)
-
 ## Browser support
 
 [HTML features supported by Chrome and other browsers](http://www.chromestatus.com/features)
@@ -27,6 +25,10 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [https://github.com/erezmazor/Zookie/blob/master/src/main/java/org/projectx/zookeeper/Speed4JMethodInterceptor.java](A Java method-interceptor)
 
+[Nodyn - Run Node.js applications on Vert.X platform](http://nodyn.io/)
+
+[Dynjs - Javascript interpreter for Java, here as plugin to Vert.x instead on Rhino](https://github.com/vert-x/mod-lang-dynjs)
+
 ### REST API
 
 [How to build a REST-based API](http://publish.luisrei.com/articles/rest.html)
@@ -41,6 +43,12 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Blizzards WoW REST-based API](http://blizzard.github.com/api-wow-docs/)
 
+[PayPal REST API](https://developer.paypal.com/webapps/developer/docs/api/)
+
+[PayPal OAuth integration](https://developer.paypal.com/webapps/developer/docs/integration/direct/paypal-oauth2/)
+
+[PayPal HATEOAS, self describing REST-API](https://developer.paypal.com/webapps/developer/docs/integration/direct/paypal-rest-payment-hateoas-links/)
+
 ### Hardware and sensor/bus-support
 
 [USB to serial IC](http://www.ftdichip.com/Products/ICs/FT232R.htm)
@@ -50,6 +58,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 [Getting Started with Java® SE Embedded on the Raspberry Pi](http://www.oracle.com/technetwork/articles/java/raspberrypi-1704896.html)
 
 [openHAB Raspberry Pi section](https://code.google.com/p/openhab/wiki/HardwareFAQ)
+
+[Vert.x on Raspberry-pi](http://touk.pl/blog/en/2013/02/23/vert-x-on-raspberry-pi/)
 
 [RXTX - Java library for communicating with serialports](http://rxtx.qbang.org/wiki/index.php/Main_Page)
 
