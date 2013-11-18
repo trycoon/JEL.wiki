@@ -93,6 +93,10 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [1-wire examples](http://blogg.sundhult.com/1-wirenatverk/)
 
+http://www.edaboard.com/group248-discussion1009.html
+
+http://blogg.sundhult.com/1-wirenatverk/1-wirereferens/
+
 ## Client
 
 ### Development environment, automated build, unit testing
