@@ -91,6 +91,8 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [Rikomagic MK802 II](http://www.cloudsto.com/component/virtuemart/rikomagic/rikomagic-mk802-ii-detail.html?Itemid=0)
 
+[1-wire examples](http://blogg.sundhult.com/1-wirenatverk/)
+
 ## Client
 
 ### Development environment, automated build, unit testing
