@@ -30,11 +30,16 @@ var pageNumber = 3;
 var numberOfObjectsPerPage = 10;
 var restUri='/user/users?skip=' + (numberOfObjectsPerPage * pageNumber) + '&take=' + numberOfObjectsPerPage
 
-A shorthand version of paging exists that is very powerful, be can only be used on the "id"-field of the entity. Example, this gives us user with id=1 and user with id=2 and users with id 4 through 8 and user with id=10.
+A shorthand version of paging exists that is very powerful, but can only be used on the "id"-field of the entity. Example, this gives us user with id=1 and user with id=2 and users with id 4 through 8 and user with id=10.
 /user/users/1,2,4-8,10
 
-/user/users/10;/user/users/11
+The API supports fetching multiple non-related resources at once, with the help of a semicolon. The API will treat this as multiple calls to the API, but return the responses in one batch just as the requests came in.
+In this example we are requesting an user with id=10 and a site with id=2.
+/user/users/10;/site/sites/2
 
+Projection is supported through the reserved word "select", using this we can specify which parts of the entity we are interested in. This is important for low bandwidth devices were we want to be sure we are just sending the information that the client-application needs. If a user-entity consists of 100 KB information, why send all this when we for the moment only are interested in presenting the username?
 
+In this example we are only returning the id and first name of user with id=10.
+/user/users/10?select=id,firstName
 
 /domain/resource1/param1?param2=value&select=~id,firstname;/domain/resource1/~id
