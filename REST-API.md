@@ -1,6 +1,6 @@
 https://apigee.com/trycoon/embed/console/jel
 
-### Basic
+### Basics
 
 How a REST-call is constructed
 
