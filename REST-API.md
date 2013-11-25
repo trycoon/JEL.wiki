@@ -34,9 +34,9 @@ The reserved words "skip" and "take" are used to support paging within the resou
 `/user/users?skip=30&take=10`
 
 Paging using Javascript code could look like this.
-`var pageNumber = 3;
-var numberOfObjectsPerPage = 10;
-var restUri='/user/users?skip=' + (numberOfObjectsPerPage * pageNumber) + '&take=' + numberOfObjectsPerPage`
+`var pageNumber = 3;`
+`var numberOfObjectsPerPage = 10;`
+`var restUri='/user/users?skip=' + (numberOfObjectsPerPage * pageNumber) + '&take=' + numberOfObjectsPerPage`
 
 A shorthand version of paging exists that is very powerful, but can only be used on the "id"-field of the entity. Example, this gives us user with id=1 and user with id=2 and users with id 4 through 8 and user with id=10.
 
