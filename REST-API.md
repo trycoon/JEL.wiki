@@ -58,3 +58,5 @@ In this example we are only returning the id and first name of user with id=10.
 ### Complex cases
 
 `/domain/resource1/param1?param2=value&select=~id,firstname;/domain/resource1/~id`
+
+Kaltura API multifetch: http://www.kaltura.com/api_v3/testmeDoc/?page=multirequest
