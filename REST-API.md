@@ -64,3 +64,5 @@ Kaltura API multifetch: http://www.kaltura.com/api_v3/testmeDoc/?page=multireque
 http://stackoverflow.com/questions/389169/best-practices-for-api-versioning
 
 http://blog.steveklabnik.com/posts/2011-07-03-nobody-understands-rest-or-http
+
+http://jsonapi.org/format/
