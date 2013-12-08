@@ -15,6 +15,8 @@ Technologies to look into and useful webpages.
 
 [OrientDB - Document based NoSQL database for Java](https://github.com/nuvolabase/orientdb/wiki)
 
+[Mod-Tinkerpop-persistor](https://github.com/aschrijver/mod-tinkerpop-persistor)
+
 [Vert.x - Node.js-like server implemented in Java](http://vertx.io/)
 
 [Quartz Scheduler - could be used to schedule sampling of sensors.](http://quartz-scheduler.org/)
