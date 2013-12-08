@@ -153,6 +153,8 @@ http://blogg.sundhult.com/1-wirenatverk/1-wirereferens/
 
 [SaSS compiler](http://benfrain.com/lightning-fast-sass-compiling-with-libsass-node-sass-and-grunt-sass/)
 
+[Bootstrap for Sass](https://github.com/jlong/sass-bootstrap)
+
 ### Offline support
 
 [Application Cache is a Douchebag](http://alistapart.com/article/application-cache-is-a-douchebag)
