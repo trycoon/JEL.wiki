@@ -1,6 +1,6 @@
 ## Mac OS X
 
-### Java 8
+#### Java 8
 http://www.mkyong.com/java/how-to-set-java_home-environment-variable-on-mac-os-x/
 
 ## Ubuntu
