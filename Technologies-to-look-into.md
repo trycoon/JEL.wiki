@@ -67,6 +67,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Maxim 1-wire API for Java](http://www.maximintegrated.com/products/ibutton/software/1wire/1wire_api.cfm)
 
+[Raspberry PI I2C interface](http://www.dreamgreenhouse.com/features/rpi/I2C/index.php)
+
 KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [KNX-hardware](http://www.smartahus.se/c_122/knx-smartahus/hager.aspx)
