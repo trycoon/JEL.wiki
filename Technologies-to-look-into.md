@@ -73,6 +73,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Koppla in en 1-wire direkt på GPIO på en Raspberry PI (t.ex. till Kjell)](http://www.dreamgreenhouse.com/features/rpi/1wire/index.php)
 
+[WiFi-plug to Raspberry PI](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1133#.U6inw3V_vNU)
+
 KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [KNX-hardware](http://www.smartahus.se/c_122/knx-smartahus/hager.aspx)
