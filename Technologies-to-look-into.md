@@ -93,6 +93,8 @@ KNX - http://en.wikipedia.org/wiki/KNX_(standard)
 
 [Beagle box black](http://beagleboard.org/Products/BeagleBone%20Black)
 
+[UDOO](http://shop.udoo.org/eu/)
+
 [Mars board](http://www.marsboard.com/)
 
 [Cubie Truck](http://cubieboard.org/)
