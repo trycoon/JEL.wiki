@@ -69,6 +69,7 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Raspberry PI I2C interface](http://www.dreamgreenhouse.com/features/rpi/I2C/index.php)
 
+[Thermal Sensor Connected Via I2C](http://raspberrypi.tomasgreno.cz/thermal-sensor-i2c.html)
 [Raspberry PI pinouts](http://elinux.org/RPi_Low-level_peripherals)
 
 [Koppla in en 1-wire direkt på GPIO på en Raspberry PI (t.ex. till Kjell)](http://www.dreamgreenhouse.com/features/rpi/1wire/index.php)
