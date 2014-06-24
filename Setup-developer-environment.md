@@ -2,7 +2,7 @@ _Here follows the steps I take to setup a complete developer environment._
 
 ### Ubuntu
 
-#### Install Java 8
+_Install Java 8_
 ```
 sudo apt-get update
 sudo apt-get install python-software-properties
@@ -11,7 +11,7 @@ sudo apt-get update
 sudo apt-get install oracle-java8-installer
 ```
 
-Various softwares
+_Various softwares_
 ```
 sudo apt-get install git-core curl build-essential openssl libssl-dev nodejs ruby
 npm install -g n
@@ -20,7 +20,7 @@ npm install -g yo
 npm install -g generator-angular
 ```
 
-Checkout JEL from Git
+_Checkout JEL from Git_
 ```
 mkdir jel && cd jel
 git clone git://github.com/trycoon/JEL.git .
