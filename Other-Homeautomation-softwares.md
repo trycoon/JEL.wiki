@@ -1,4 +1,4 @@
-_For inspiration and integration_
+_For inspiration and integration._
 
 [Open Home Control - Lot's of hardware for homeautomation, we must support this.](http://www.open-home-control.com/)
 
