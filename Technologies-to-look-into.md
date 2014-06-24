@@ -51,67 +51,6 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [PayPal HATEOAS, self describing REST-API](https://developer.paypal.com/webapps/developer/docs/integration/direct/paypal-rest-payment-hateoas-links/)
 
-### Hardware and sensor/bus-support
-
-[USB to serial IC](http://www.ftdichip.com/Products/ICs/FT232R.htm)
-
-[Open Home Control - Lot's of hardware for homeautomation, we must support this.](http://www.open-home-control.com/)
-
-[Getting Started with Java® SE Embedded on the Raspberry Pi](http://www.oracle.com/technetwork/articles/java/raspberrypi-1704896.html)
-
-[openHAB Raspberry Pi section](https://code.google.com/p/openhab/wiki/HardwareFAQ)
-
-[Vert.x on Raspberry-pi](http://touk.pl/blog/en/2013/02/23/vert-x-on-raspberry-pi/)
-
-[RXTX - Java library for communicating with serialports](http://rxtx.qbang.org/wiki/index.php/Main_Page)
-
-[Maxim 1-wire API for Java](http://www.maximintegrated.com/products/ibutton/software/1wire/1wire_api.cfm)
-
-[Raspberry PI I2C interface](http://www.dreamgreenhouse.com/features/rpi/I2C/index.php)
-
-[Thermal Sensor Connected Via I2C](http://raspberrypi.tomasgreno.cz/thermal-sensor-i2c.html)
-[Raspberry PI pinouts](http://elinux.org/RPi_Low-level_peripherals)
-
-[Koppla in en 1-wire direkt på GPIO på en Raspberry PI (t.ex. till Kjell)](http://www.dreamgreenhouse.com/features/rpi/1wire/index.php)
-
-[WiFi-plug to Raspberry PI](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1133#.U6inw3V_vNU)
-
-KNX - http://en.wikipedia.org/wiki/KNX_(standard)
-
-[KNX-hardware](http://www.smartahus.se/c_122/knx-smartahus/hager.aspx)
-
-[KNX@Home 2 - software](http://knxathome.fh-deggendorf.de/wiki-knxathome2/index.php/Main_Page)
-
-[Calimero - Java KNX API](http://calimero.sourceforge.net/)
-
-[EnOcean](http://en.wikipedia.org/wiki/EnOcean)
-
-[EnOcean - Java API](http://www.slideshare.net/pptofpiyu/en-ocean-java-api-istochnikov-chand-1?src=related_normal&rel=7480812)
-
-[PLC-bus](http://en.wikipedia.org/wiki/PLCBUS)
-
-[Z-wave for Raspberry Pi](http://www.raspberrypi.org/phpBB3/viewtopic.php?t=16603&p=225970)
-
-[Wireless connectivity](http://openenergymonitor.org/emon/node/271)
-
-[Beagle box black](http://beagleboard.org/Products/BeagleBone%20Black)
-
-[UDOO](http://shop.udoo.org/eu/)
-
-[Mars board](http://www.marsboard.com/)
-
-[Cubie Truck](http://cubieboard.org/)
-
-[Rikomagic MK802 II](http://www.cloudsto.com/component/virtuemart/rikomagic/rikomagic-mk802-ii-detail.html?Itemid=0)
-
-[1-wire examples](http://blogg.sundhult.com/1-wirenatverk/)
-
-[1-wire CAT5 cable example](http://www.dreamgreenhouse.com/designs/automation/1wire/index.php)
-
-http://www.edaboard.com/group248-discussion1009.html
-
-http://blogg.sundhult.com/1-wirenatverk/1-wirereferens/
-
 ## Client
 
 ### Development environment, automated build, unit testing
