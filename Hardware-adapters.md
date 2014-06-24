@@ -27,7 +27,7 @@ _All sorts of devices and adapters we would like to support. Add information und
 
 ***
 
-[1-Wire]
+### 1-Wire
 
 [Wikipedia](http://en.wikipedia.org/wiki/1-Wire)
 
