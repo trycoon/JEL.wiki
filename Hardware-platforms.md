@@ -1,4 +1,4 @@
-_Sections of different computers suitable for running JEL or parts of it._
+_Different computers suitable for running JEL or parts of it. Add information and links to homepages, blogs, forums and more under each section._
 
 
 ### Raspberry Pi
