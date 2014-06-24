@@ -1,19 +1,35 @@
-_Here follows the steps I take to setup a complete developer environment_
+_Here follows the steps I take to setup a complete developer environment._
 
 ### Ubuntu
 
-1. sudo yum update
-2. sudo yum install git-core curl build-essential openssl libssl-dev nodejs openjdk-7-jdk ruby
-3. npm install -g n
-4. n stable
-5. npm install -g yo
-6. npm install -g generator-angular
-7. mkdir jel && cd jel
-8. git clone git://github.com/trycoon/JEL.git .
+#### Install Java 8
+```
+sudo apt-get update
+sudo apt-get install python-software-properties
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java8-installer
+```
 
+Various softwares
+```
+sudo apt-get install git-core curl build-essential openssl libssl-dev nodejs ruby
+npm install -g n
+n stable
+npm install -g yo
+npm install -g generator-angular
+```
+
+Checkout JEL from Git
+```
+mkdir jel && cd jel
+git clone git://github.com/trycoon/JEL.git .
+```
 ***
 
 ### Mac OS X
+[TDB]
+http://www.mkyong.com/java/how-to-set-java_home-environment-variable-on-mac-os-x/
 
 
 ***
