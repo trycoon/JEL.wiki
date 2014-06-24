@@ -6,7 +6,7 @@ Even though an advanced texteditor would do, we recommend the use of an [IDE](ht
   
 [Download Netbeans here.](http://netbeans.org/downloads/) (Take the Java EE-version to get HTML and javascript support)
 
-If you still want to use an texteditor, we could recommend [Brackets](http://brackets.io/).
+If you still want to use an texteditor, we recommend [Brackets](http://brackets.io/).
 
 
 ### Ubuntu
