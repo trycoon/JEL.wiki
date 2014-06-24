@@ -1,0 +1,5 @@
+__For inspiration and integration
+
+[Open Home Control - Lot's of hardware for homeautomation, we must support this.](http://www.open-home-control.com/)
+
+[openHAB Raspberry Pi section](https://code.google.com/p/openhab/wiki/HardwareFAQ)
