@@ -1,0 +1,55 @@
+_All sorts of devices and adapters we would like to support. Add information under each section._
+
+
+## KNX
+[Wikipedia](http://en.wikipedia.org/wiki/KNX_(standard))
+
+[Calimero - Java KNX API](http://calimero.sourceforge.net/)
+
+[KNX@Home 2 - software](http://knxathome.fh-deggendorf.de/wiki-knxathome2/index.php/Main_Page)
+
+[Smartahus.se - Swedish reseller](http://www.smartahus.se/c_122/knx-smartahus/hager.aspx)
+
+
+***
+
+### EnOcean
+[Wikipedia](http://en.wikipedia.org/wiki/EnOcean)
+
+[EnOcean - Java API](http://www.slideshare.net/pptofpiyu/en-ocean-java-api-istochnikov-chand-1?src=related_normal&rel=7480812)
+
+
+***
+
+### PLC-bus
+[Wikipedia](http://en.wikipedia.org/wiki/PLCBUS)
+
+
+***
+
+[1-Wire]
+
+[Wikipedia](http://en.wikipedia.org/wiki/1-Wire)
+
+[1-wire CAT5 cable example](http://www.dreamgreenhouse.com/designs/automation/1wire/index.php)
+
+[Maxim 1-wire API for Java](http://www.maximintegrated.com/products/ibutton/software/1wire/1wire_api.cfm)
+
+[1-wire lamp control](http://www.edaboard.com/group248-discussion1009.html)
+
+[1-wire examples(swedish)](http://blogg.sundhult.com/1-wirenatverk/)
+
+[1-wire examples #2(swedish)](http://blogg.sundhult.com/1-wirenatverk/1-wirereferens/)
+
+
+***
+
+### Various stuff
+
+[RXTX - Java library for communicating with serialports](https://github.com/rxtx/rxtx)
+
+[Java Simple Serial Connector](https://github.com/scream3r/java-simple-serial-connector)
+
+[USB to serial IC](http://www.ftdichip.com/Products/ICs/FT232R.htm)
+
+[HopeRF RFM12B - wireless transceiver](http://openenergymonitor.org/emon/node/271)
