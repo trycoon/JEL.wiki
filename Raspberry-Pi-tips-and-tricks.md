@@ -1,4 +1,3 @@
-
 ### Reset lost password
 1. Insert the card in your Mac SD card reader (must work on Window too);
 
