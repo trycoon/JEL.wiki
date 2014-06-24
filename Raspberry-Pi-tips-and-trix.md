@@ -1,4 +1,5 @@
-Reset lost password:
+
+### Reset lost password
 1. Insert the card in your Mac SD card reader (must work on Window too);
 
 2. Edit the file “cmdline.txt” and append “init=/bin/sh” (thanks Joe Schmoe). The Rpi will boot in single user mode;
