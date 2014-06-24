@@ -1,5 +1,3 @@
-## Hardware platforms
-
 _Sections of different computers suitable for running JEL or parts of it._
 
 
