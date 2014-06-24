@@ -1,4 +1,4 @@
-**Here follows the steps I take to setup a complete developer environment**
+_Here follows the steps I take to setup a complete developer environment_
 
 ### Ubuntu
 
