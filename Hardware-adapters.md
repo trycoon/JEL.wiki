@@ -1,7 +1,7 @@
 _All sorts of devices and adapters we would like to support. Add information under each section._
 
 
-## KNX
+### KNX
 [Wikipedia](http://en.wikipedia.org/wiki/KNX_(standard))
 
 [Calimero - Java KNX API](http://calimero.sourceforge.net/)
