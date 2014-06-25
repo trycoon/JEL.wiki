@@ -109,7 +109,7 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Script easing offline support](http://github.hubspot.com/offline/docs/welcome)
 
-### Javascript
+## Various Javascript stuff
 
 [Intro.js - new features wizzard](http://usablica.github.io/intro.js/)
 
@@ -126,7 +126,5 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 [Namespacing in JavaScript](http://javascriptweblog.wordpress.com/2010/12/07/namespacing-in-javascript/)
 
 [Named function expressions demystified](http://kangax.github.com/nfe/)
-
-[Javascript Namespace Declaration](http://stackoverflow.com/questions/881515/javascript-namespace-declaration)
 
 [Writing Fast, Memory-Efficient JavaScript](http://coding.smashingmagazine.com/2012/11/05/writing-fast-memory-efficient-javascript/)
