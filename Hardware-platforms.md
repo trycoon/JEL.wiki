@@ -7,8 +7,6 @@ _Different computers suitable for running JEL or parts of it. Add information an
 
 [Getting Started with Java® SE Embedded on the Raspberry Pi](http://www.oracle.com/technetwork/articles/java/raspberrypi-1704896.html)
 
-[Vert.x on Raspberry Pi](http://touk.pl/blog/en/2013/02/23/vert-x-on-raspberry-pi/)
-
 [Raspberry Pi I2C interface](http://www.dreamgreenhouse.com/features/rpi/I2C/index.php)
 
 [Raspberry Pi pinouts](http://elinux.org/RPi_Low-level_peripherals)
