@@ -11,7 +11,9 @@
 ##Server
 [OrientDB - Document based NoSQL database for Java](https://github.com/nuvolabase/orientdb/wiki)
 
-[Vert.x - Node.js-like server implemented in Java](http://vertx.io/)
+[Vert.x on Raspberry Pi](http://touk.pl/blog/en/2013/02/23/vert-x-on-raspberry-pi/)
+
+[Vert.x on Raspberry Pi, example #2](https://github.com/lhuet/vertx-domo-web)
 
 [Quartz Scheduler - could be used to schedule sampling of sensors.](http://quartz-scheduler.org/)
 
