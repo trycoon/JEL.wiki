@@ -15,8 +15,6 @@ Technologies to look into and useful webpages.
 
 [OrientDB - Document based NoSQL database for Java](https://github.com/nuvolabase/orientdb/wiki)
 
-[Mod-Tinkerpop-persistor](https://github.com/aschrijver/mod-tinkerpop-persistor)
-
 [Vert.x - Node.js-like server implemented in Java](http://vertx.io/)
 
 [Quartz Scheduler - could be used to schedule sampling of sensors.](http://quartz-scheduler.org/)
@@ -24,12 +22,6 @@ Technologies to look into and useful webpages.
 http://www.9lessons.info/2011/07/login-with-google-account.html
 
 http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebook-account-on-gae-using-oauth
-
-[https://github.com/erezmazor/Zookie/blob/master/src/main/java/org/projectx/zookeeper/Speed4JMethodInterceptor.java](A Java method-interceptor)
-
-[Nodyn - Run Node.js applications on Vert.X platform](http://nodyn.io/)
-
-[Dynjs - Javascript interpreter for Java, here as plugin to Vert.x instead on Rhino](https://github.com/vert-x/mod-lang-dynjs)
 
 ### REST API
 
