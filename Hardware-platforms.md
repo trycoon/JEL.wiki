@@ -51,3 +51,6 @@ _Different computers suitable for running JEL or parts of it. Add information an
 
 
 ***
+
+### Ninja Blocks
+[Ninja Blocks - Devices (similar to how JEL should work)](http://docs.ninja.is/rest/device.html)
