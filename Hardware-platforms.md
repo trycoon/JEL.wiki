@@ -3,7 +3,7 @@ _Different computers suitable for running JEL or parts of it. Add information an
 
 ### Raspberry Pi
 
-[Homepage](http://www.raspberrypi.org/)
+[Raspberry Pi](http://www.raspberrypi.org/)
 
 [Getting Started with Java® SE Embedded on the Raspberry Pi](http://www.oracle.com/technetwork/articles/java/raspberrypi-1704896.html)
 
@@ -17,38 +17,54 @@ _Different computers suitable for running JEL or parts of it. Add information an
 
 [Z-wave for Raspberry Pi](http://www.raspberrypi.org/phpBB3/viewtopic.php?t=16603&p=225970)
 
+[Java library for accessing SPI, i2c, RS232, and more on Raspberry PI](http://pi4j.com/index.html)
+
+[Strip Raspbian from unnecessary packages](http://www.cnx-software.com/2012/07/31/84-mb-minimal-raspbian-armhf-image-for-raspberry-pi/)
+
 [WiFi-plug, one of many, suitable for Raspberry Pi](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1133#.U6inw3V_vNU)
 
+[Swedish reseller of Abiowire](https://www.m.nu/abiowire-i2c-to-17-1wire-channels-with-rtc-clock-p-928.html)
 
 ***
 
 ### BeagleBone Black
-[Homepage](http://beagleboard.org/Products/BeagleBone%20Black)
+[BeagleBone Black](http://beagleboard.org/Products/BeagleBone%20Black)
 
 
 ***
 
 ### UDOO
-[Homepage](http://shop.udoo.org/eu/)
+[UDOO](http://shop.udoo.org/eu/)
 
 
 ***
 
 ### Mars board
-[Homepage](http://www.marsboard.com/)
+[Mars board](http://www.marsboard.com/)
 
 
 ***
 
 ### Cubieboard
-[Homepage](http://cubieboard.org/)
+[Cubieboard](http://cubieboard.org/)
 
 
 ***
 
 ### Rikomagic MK802 II
-[Homepage](http://www.cloudsto.com/component/virtuemart/rikomagic/rikomagic-mk802-ii-detail.html?Itemid=0)
+[Rikomagic MK802 II](http://www.cloudsto.com/component/virtuemart/rikomagic/rikomagic-mk802-ii-detail.html?Itemid=0)
 
+
+***
+
+### Tessel - Running Node.js native with WiFi
+[Tessel](http://tessel.io/)
+
+
+***
+
+### Espruino - Javascript software on onechip computers
+[Espruino](http://www.espruino.com/)
 
 ***
 
