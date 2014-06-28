@@ -1,6 +1,6 @@
 Bear with me and I'll try to explain the various parts of a basic JEL setup, it's not that hard once you have read through the following sections.
 
-![JEL Concept drawing](https://github.com/trycoon/JEL-Server/raw/master/documentation/drawings/JEL-Concept.png)
+![JEL Concept drawing](https://github.com/trycoon/JEL/raw/master/documentation/drawings/JEL-Concept.png)
 _The JEL core parts._
 
 ## Dictionary - Common words and terms
@@ -32,7 +32,7 @@ By default the core JEL-server software provides a common platform, some basic s
 
 Adapters are the pieces of software that does the actual communication with the hardware, they also implement a common API allowing the core-software to talk with them and their devices without knowing the adapters inner workings. A server usually has several adapters set up at once allowing the software to talk to different types of units (devices) of hardware at the same time. Depending on the adapters it's quite common to bind to a hardware port (USB, Serial RS-232, Parallellport) or a network socket. There could be several adapters of the same type setup at the same server, but then they are usually bound to different hardware ports. An illustration might help to clarify this:
 
-![Adapter-Device relationship drawing](https://raw.github.com/trycoon/JEL-Server/master/documentation/drawings/Adapter-Device-relationship.png)
+![Adapter-Device relationship drawing](https://raw.github.com/trycoon/JEL/master/documentation/drawings/Adapter-Device-relationship.png)
 
 The top big box represent the JEL Server, it could be a Master or one of many Satellites.
 Below the Server we have the various adapters (mint green) that are installed, these could come included in the standard installation or as separate plugins. They are illustrated above with their name and what hardware port they are connected to (by Linux namestandard in this case).
