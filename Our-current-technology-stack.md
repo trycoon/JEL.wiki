@@ -7,6 +7,12 @@
 
 [Google JSDoc](https://developers.google.com/closure/compiler/docs/js-for-compiler)
 
+## Deployment
+
+[FPM - Multiple package builder](https://github.com/jordansissel/fpm)
+
+## Testing
+[Cucumber.js](http://flippinawesome.org/2014/01/27/bdd-in-javascript-with-cucumberjs)
 
 ##Server
 [OrientDB - Document based NoSQL database for Java](https://github.com/nuvolabase/orientdb/wiki)
@@ -14,6 +20,8 @@
 [Vert.x on Raspberry Pi](http://touk.pl/blog/en/2013/02/23/vert-x-on-raspberry-pi/)
 
 [Vert.x on Raspberry Pi, example #2](https://github.com/lhuet/vertx-domo-web)
+
+[Yoke - Express for Vert.x](http://pmlopes.github.io/yoke/)
 
 [Quartz Scheduler - could be used to schedule sampling of sensors.](http://quartz-scheduler.org/)
 
