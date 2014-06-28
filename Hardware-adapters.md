@@ -53,3 +53,11 @@ _All sorts of devices and adapters we would like to support. Add information und
 [USB to serial IC](http://www.ftdichip.com/Products/ICs/FT232R.htm)
 
 [HopeRF RFM12B - wireless transceiver](http://openenergymonitor.org/emon/node/271)
+
+[5v dc/dc converter, nice LM7805 replacer](http://www.tracopower.com/fileadmin/medien/dokumente/pdf/datasheets/tsr1.pdf)
+
+[Eagle PCB CAD](http://www.cadsoftusa.com/download-eagle/?language=en)
+
+[PCB-cart - PCB manufacturer](http://www.pcbcart.com/cart.php)
+
+[Good advices on the road, when ordering hardware components on the net](http://www.startupbros.com/how-to-avoid-scams-middle-men-and-fraud-on-alibaba/)
