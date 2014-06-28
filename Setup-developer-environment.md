@@ -37,9 +37,14 @@ git clone git://github.com/trycoon/JEL.git .
 ***
 
 ### Mac OS X
-[TDB]
-http://www.mkyong.com/java/how-to-set-java_home-environment-variable-on-mac-os-x/
-
+1. Go to the App Store application and choose to install Xcode.
+2. Install Java 8: http://www.mkyong.com/java/how-to-set-java_home-environment-variable-on-mac-os-x/
+3. Install [Homebrew](http://brew.sh/) 
+4. brew doctor
+5. brew update
+6. brew install vert.x
+7. ```mkdir jel && cd jel```
+8. ```git clone https://github.com/trycoon/JEL.git .```
 
 ***
 
