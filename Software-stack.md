@@ -60,6 +60,9 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Can I use it? - What HTML5 features can we use safely today?](http://caniuse.com/)
 
+### Grunt
+[Grunt article](http://24ways.org/2013/grunt-is-not-weird-and-hard)
+
 ### Angular.js
 
 [AngularJS Tutorial: Learn to Build Modern Web Apps](http://www.thinkster.io/pick/GUIDJbpIie/angularjs-tutorial-learn-to-build-modern-web-apps?utm_source=javascriptweekly&utm_medium=email#item-521e45b3fe0324d46b00005d)
@@ -70,8 +73,14 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Mock backend on Angular.js](http://www.opensourceconnections.com/2013/09/16/prototype-angular-uis-without-a-backend/?utm_source=javascriptweekly&utm_medium=email)
 
+[Logging to console](http://www.webdeveasy.com/service-providers-in-angularjs-and-logger-implementation)
+
+[angular-d3-svg](http://alexandros.resin.io/angular-d3-svg)
+
 ### Visual
 [Javascript library that could be used for graphs, drawing and modeling. Based upon SVG and vector graphics.](http://raphaeljs.com/)
+
+[Spin.js - Spinner](http://fgnass.github.io/spin.js/)
 
 [Snap - Successor to raphael.js](http://snapsvg.io/)
 
@@ -85,6 +94,10 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [D3 - Data-Driven Documents] (http://d3js.org/)
 
+[Library not to be used, but contains interesting code for using D3-graphs as Web Components](http://openbrainsrc.github.io/Radian/index.html)
+
+[Sigma.js - Graph-library](http://sigmajs.org)
+
 [Make all icons as a font, for performance and scalable display](http://icomoon.io/#home)
 
 [Bootstrap - Basic UI-style and components](http://twitter.github.com/bootstrap/)
@@ -94,6 +107,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 [Odometer - Till elmätare?] (http://github.hubspot.com/odometer/)
 
 [DropZoneJs - Filuppladdningsmodul](http://www.dropzonejs.com/)
+
+[Headroom - Show/hide header when srolling page](http://wicky.nillia.ms/headroom.js)
 
 ### CSS
 
@@ -118,6 +133,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 [Application Cache is a Douchebag](http://alistapart.com/article/application-cache-is-a-douchebag)
 
 [Script easing offline support](http://github.hubspot.com/offline/docs/welcome)
+
+[LocalForge - offline library](https://hacks.mozilla.org/2014/02/localforage-offline-storage-improved/)
 
 ## Various Javascript stuff
 
