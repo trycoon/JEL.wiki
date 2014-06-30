@@ -29,6 +29,8 @@ http://www.9lessons.info/2011/07/login-with-google-account.html
 
 http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebook-account-on-gae-using-oauth
 
+[Java 8 Nashorn Tutorial](http://winterbe.com/posts/2014/04/05/java8-nashorn-tutorial)
+
 ### REST API
 
 [How to build a REST-based API](http://publish.luisrei.com/articles/rest.html)
@@ -76,6 +78,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 [Logging to console](http://www.webdeveasy.com/service-providers-in-angularjs-and-logger-implementation)
 
 [angular-d3-svg](http://alexandros.resin.io/angular-d3-svg)
+
+[n3-charts](http://n3-charts.github.io/line-chart)
 
 ### Visual
 [Javascript library that could be used for graphs, drawing and modeling. Based upon SVG and vector graphics.](http://raphaeljs.com/)
