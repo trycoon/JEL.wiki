@@ -81,6 +81,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [n3-charts](http://n3-charts.github.io/line-chart)
 
+[angular-vertxbus-adapter](https://github.com/knalli/angular-vertxbus/blob/master/src/angular-vertxbus-adapter.coffee)
+
 ### Visual
 [Javascript library that could be used for graphs, drawing and modeling. Based upon SVG and vector graphics.](http://raphaeljs.com/)
 
