@@ -31,6 +31,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Java 8 Nashorn Tutorial](http://winterbe.com/posts/2014/04/05/java8-nashorn-tutorial)
 
+[GreenMail - Java library for sending and receiving mail. Send mail from JEL or allow JEL receive command by email](http://www.icegreen.com/greenmail/)
+
 ### REST API
 
 [How to build a REST-based API](http://publish.luisrei.com/articles/rest.html)
