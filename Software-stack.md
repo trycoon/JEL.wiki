@@ -17,6 +17,8 @@
 ##Server
 [OrientDB - Document based NoSQL database for Java](https://github.com/nuvolabase/orientdb/wiki)
 
+[Vert.x - Getting started](http://www.javaworld.com/article/2078838/mobile-java/open-source-java-projects-vert-x.html)
+
 [Vert.x on Raspberry Pi](http://touk.pl/blog/en/2013/02/23/vert-x-on-raspberry-pi/)
 
 [Vert.x on Raspberry Pi, example #2](https://github.com/lhuet/vertx-domo-web)
