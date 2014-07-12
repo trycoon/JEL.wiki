@@ -49,6 +49,13 @@ _All sorts of devices and adapters we would like to support. Add information und
 [Lockitron API](https://api.lockitron.com/)
 
 ***
+
+### Smart locks
+
+[Garden automation](http://myplantlink.com/)
+
+
+***
 ### Various stuff
 
 [RXTX - Java library for communicating with serialports](https://github.com/rxtx/rxtx)
