@@ -44,6 +44,11 @@ _All sorts of devices and adapters we would like to support. Add information und
 
 ***
 
+### Smart locks
+
+[Lockitron API](https://api.lockitron.com/)
+
+***
 ### Various stuff
 
 [RXTX - Java library for communicating with serialports](https://github.com/rxtx/rxtx)
