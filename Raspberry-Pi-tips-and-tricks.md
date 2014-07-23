@@ -1,5 +1,5 @@
-
-(http://www.adafruit.com/blog/2014/03/28/how-to-install-oracle-jdk-8-on-raspberry-pi-piday-raspberrypi-raspberry_pi/)[Installing Java 8 on Raspberrry Pi]
+### Installing Java 8
+[Installing Java 8 on Raspberry Pi](http://www.adafruit.com/blog/2014/03/28/how-to-install-oracle-jdk-8-on-raspberry-pi-piday-raspberrypi-raspberry_pi/)
 
 ### Reset lost password
 1. Insert the card in your Mac SD card reader (must work on Window too);
