@@ -5,7 +5,7 @@ _The JEL core parts._
 
 ## Dictionary - Common words and terms
 
-**_Server_** - The software that does the actual logging/controlling, retrieving and storing of information, and serving the clients. The Master and Satellites are two types of server softwares.
+**_Server_** - The software that does the actual logging/controlling, retrieving and storing of information, and serving the clients. The Master and Satellites are two types of server softwares. 
 
 _**Client**_ - Any software that connect to the Master-server through any of its Service endpoints. A standard installation of JEL contains a web based client used to administrate and visualize the installation, but third-party softwares could also act as clients, and you could with ease build your own client. Usually a client has some kind of User Interface (UI), but it could also be an other backend/server software integrating with JEL.
 
