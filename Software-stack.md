@@ -71,6 +71,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 ### Angular.js
 
+[Ionic Framework](http://ionicframework.com/)
+
 [AngularJS Tutorial: Learn to Build Modern Web Apps](http://www.thinkster.io/pick/GUIDJbpIie/angularjs-tutorial-learn-to-build-modern-web-apps?utm_source=javascriptweekly&utm_medium=email#item-521e45b3fe0324d46b00005d)
 
 [Learn angularjs, 5 examples](http://tutorialzine.com/2013/08/learn-angularjs-5-examples/?utm_source=javascriptweekly&utm_medium=email)
