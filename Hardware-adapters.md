@@ -72,4 +72,6 @@ _All sorts of devices and adapters we would like to support. Add information und
 
 [PCB-cart - PCB manufacturer](http://www.pcbcart.com/cart.php)
 
+[OSH Park - PCB manufacturer](https://www.oshpark.com/)
+
 [Good advices on the road, when ordering hardware components on the net](http://www.startupbros.com/how-to-avoid-scams-middle-men-and-fraud-on-alibaba/)
