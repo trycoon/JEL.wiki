@@ -10,6 +10,10 @@ _All sorts of devices and adapters we would like to support. Add information und
 
 [Smartahus.se - Swedish reseller](http://www.smartahus.se/c_122/knx-smartahus/hager.aspx)
 
+***
+
+### Z-Wave
+[Kompatibilitetsguide Z-Wave](http://wiki.m.nu/index.php/Kompatibilitetsguide_Z-Wave)
 
 ***
 
