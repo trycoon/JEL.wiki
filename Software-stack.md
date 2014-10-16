@@ -96,6 +96,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 ### Visual
 [Javascript library that could be used for graphs, drawing and modeling. Based upon SVG and vector graphics.](http://raphaeljs.com/)
 
+http://css-tricks.com/perfect-full-page-background-image/
+
 [Spin.js - Spinner](http://fgnass.github.io/spin.js/)
 
 [Snap - Successor to raphael.js](http://snapsvg.io/)
