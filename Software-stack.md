@@ -10,6 +10,7 @@
 ## Deployment
 
 [FPM - Multiple package builder](https://github.com/jordansissel/fpm)
+[Maven example](https://github.com/ciber/alfresco-js-batch-executer/blob/master/pom.xml)
 
 ## Testing
 [Cucumber.js](http://flippinawesome.org/2014/01/27/bdd-in-javascript-with-cucumberjs)
