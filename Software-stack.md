@@ -10,6 +10,7 @@
 ## Deployment
 
 [FPM - Multiple package builder](https://github.com/jordansissel/fpm)
+
 [Maven example](https://github.com/ciber/alfresco-js-batch-executer/blob/master/pom.xml)
 
 ## Testing
@@ -62,6 +63,7 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 ##Client
 
+[MicroJS-A list of various javascript libraries](http://microjs.com/#)
 
 ### Browser support
 
