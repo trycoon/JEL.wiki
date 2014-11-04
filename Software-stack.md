@@ -16,6 +16,8 @@
 ## Testing
 [Cucumber.js](http://flippinawesome.org/2014/01/27/bdd-in-javascript-with-cucumberjs)
 
+[Nightmare - Highlevel PhantomJs support](http://www.nightmarejs.org/)
+
 ##Server
 [OrientDB - Document based NoSQL database for Java](https://github.com/nuvolabase/orientdb/wiki)
 
