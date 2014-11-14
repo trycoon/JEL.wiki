@@ -45,6 +45,7 @@ _All sorts of devices and adapters we would like to support. Add information und
 
 [1-wire examples #2(swedish)](http://blogg.sundhult.com/1-wirenatverk/1-wirereferens/)
 
+[http://www.maximintegrated.com/en/app-notes/index.mvp/id/148](Guidelines for Reliable Long Line 1-Wire Networks)
 
 ***
 
