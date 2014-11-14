@@ -62,6 +62,8 @@ _All sorts of devices and adapters we would like to support. Add information und
 ***
 ### Various stuff
 
+[http://futurlec.com/SMD_Adapters.shtml](SMD-Adapters)
+
 [RXTX - Java library for communicating with serialports](https://github.com/rxtx/rxtx)
 
 [Java Simple Serial Connector](https://github.com/scream3r/java-simple-serial-connector)
