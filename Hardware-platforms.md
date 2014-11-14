@@ -11,6 +11,8 @@ _Different computers suitable for running JEL or parts of it. Add information an
 
 [Raspberry Pi pinouts](http://elinux.org/RPi_Low-level_peripherals)
 
+[http://turnernet.org/?p=196](1 Wire Hardware Interface)
+
 [Thermal Sensor Connected Via I2C](http://raspberrypi.tomasgreno.cz/thermal-sensor-i2c.html)
 
 [Raspberry Pi & Dallas 1-Wire](http://www.dreamgreenhouse.com/features/rpi/1wire/index.php)
