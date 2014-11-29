@@ -29,10 +29,23 @@ Hardware
   Id
   VendorId
   Port
-InvertedInput
+ValueTransformation
+ValueType
 SmallDisplay: text
 MediumDisplay: gauge
 LargeDisplay: gauge
+
+
+s_<sensorId>_2014-11-27:
+Time
+Value
+
+
+EventLog
+Type
+Timestamp
+Source
+Event
 
 
 
