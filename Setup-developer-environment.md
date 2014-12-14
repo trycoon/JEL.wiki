@@ -22,11 +22,11 @@ sudo apt-get install oracle-java8-installer
 
 _Various softwares_
 ```
-sudo apt-get install git-core curl build-essential openssl libssl-dev nodejs ruby
+sudo apt-get install git-core curl build-essential openssl libssl-dev nodejs ruby ruby-dev
+sudo gem install compass
 npm install -g n
-n stable
-npm install -g yo
-npm install -g generator-angular
+sudo n stable
+npm install -g yo grunt-contrib-compass grunt-mocha generator-ember
 ```
 
 _Checkout JEL from Git_
@@ -38,13 +38,14 @@ git clone git://github.com/trycoon/JEL.git .
 
 ### Mac OS X
 1. Go to the App Store application and choose to install Xcode.
-2. Install Java 8: http://www.mkyong.com/java/how-to-set-java_home-environment-variable-on-mac-os-x/
-3. Install [Homebrew](http://brew.sh/) 
-4. brew doctor
-5. brew update
-6. brew install vert.x
-7. ```mkdir jel && cd jel```
-8. ```git clone https://github.com/trycoon/JEL.git .```
+2. xcode-select --install
+3. Install Java 8: http://www.mkyong.com/java/how-to-set-java_home-environment-variable-on-mac-os-x/
+4. Install [Homebrew](http://brew.sh/) 
+5. brew doctor
+6. brew update
+7. brew install vert.x
+8. ```mkdir jel && cd jel```
+9. ```git clone https://github.com/trycoon/JEL.git .```
 
 ***
 
@@ -54,4 +55,4 @@ git clone git://github.com/trycoon/JEL.git .
 
 ***
 
-Missing any system?
+Missing any systems?
