@@ -77,6 +77,8 @@ _All sorts of devices and adapters we would like to support. Add information und
 
 [Eagle PCB CAD](http://www.cadsoftusa.com/download-eagle/?language=en)
 
+[KiCAD](http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite)
+
 [PCB-cart - PCB manufacturer](http://www.pcbcart.com/cart.php)
 
 [OSH Park - PCB manufacturer](https://www.oshpark.com/)
