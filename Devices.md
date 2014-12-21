@@ -8,77 +8,77 @@ G - a number corresponding to the port that the device is attached to.
 
 Sensor:
 
-Id
+`Id`
 
-Name
+`Name`
 
-Description
+`Description`
 
-GPS-position
+`GPS-position`
 
-CurrentValue
+`CurrentValue`
 
-  Value
+  `Value`
 
-  Time
+  `Time`
 
-LastValue
+`LastValue`
 
-  Value
+  `Value`
 
-  Time
+  `Time`
 
-MaxValue
+`MaxValue`
 
-  Value
+  `Value`
 
-  Time
+  `Time`
 
-MinValue
+`MinValue`
 
-  Value
+  `Value`
 
-  Time
+  `Time`
 
-State (connected/disconnected)
+`State (connected/disconnected)`
 
-SampleDelay (ms)
+`SampleDelay (ms)`
 
-Hardware
+`Hardware`
 
-  Id
+  `Id`
 
-  VendorId
+  `VendorId`
 
-  Port
+  `Port`
 
-ValueTransformation
+`ValueTransformation`
 
-ValueType
+`ValueType`
 
-SmallDisplay: text
+`SmallDisplay: text`
 
-MediumDisplay: gauge
+`MediumDisplay: gauge`
 
-LargeDisplay: gauge
+`LargeDisplay: gauge`
 
 
 s_<sensorId>_2014-11-27:
 
-Time
+`Time`
 
-Value
+`Value`
 
 
 EventLog
 
-Type
+`Type`
 
-Timestamp
+`Timestamp`
 
-Source
+`Source`
 
-Event
+`Event`
 
 
 
