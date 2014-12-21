@@ -8,79 +8,47 @@ G - a number corresponding to the port that the device is attached to.
 
 Sensor:
 
-    
     Id
     Name
     Description
-
-`GPS-position`
-
-`CurrentValue`
-
-  `Value`
-
-  `Time`
-
-`LastValue`
-
-  `Value`
-
-  `Time`
-
-`MaxValue`
-
-  `Value`
-
-  `Time`
-
-`MinValue`
-
-  `Value`
-
-  `Time`
-
-`State (connected/disconnected)`
-
-`SampleDelay (ms)`
-
-`Hardware`
-
-  `Id`
-
-  `VendorId`
-
-  `Port`
-
-`ValueTransformation`
-
-`ValueType`
-
-`SmallDisplay: text`
-
-`MediumDisplay: gauge`
-
-`LargeDisplay: gauge`
+    GPS-position
+    CurrentValue
+        Value
+        Time
+    LastValue
+        Value
+        Time
+    MaxValue
+        Value
+        Time
+    MinValue
+        Value
+        Time
+    State [string]("connected"|"disconnected")
+    SampleDelay (ms)
+    Hardware
+        Id
+        VendorId
+        Port
+    ValueTransformation [string]("=i*0.5")
+    ValueType [string]("number"|"string")
+    SmallPresentation: [string]("text"|"gauge"|...)
+    MediumPresentation: [string]("text"|"gauge"|...)
+    LargePresentation: [string]("text"|"gauge"|...)
 
 
 s_<sensorId>_2014-11-27:
 
-`Time`
-
-`Value`
+    Time
+    Value
 
 
 EventLog
 
-`Type`
-
-`Timestamp`
-
-`Source`
-
-`Event`
-
-
-
+    Type
+    Timestamp
+    Source
+    Event
 
 
 Build Stevenson screen:
