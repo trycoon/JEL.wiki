@@ -8,9 +8,8 @@ G - a number corresponding to the port that the device is attached to.
 
 Sensor:
 
-`
-Id
-Name
+`Id`
+`Name`
 Description`
 
 `GPS-position`
