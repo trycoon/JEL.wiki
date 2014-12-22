@@ -1,10 +1,3 @@
-GUID - the device's globally unique ID.
-
-D - the device ID, unique within a manufacturer's devices.
-
-V - the vendor ID of the device, unique to the manufacturer.
-
-G - a number corresponding to the port that the device is attached to.
 
 Sensor:
 
@@ -13,16 +6,16 @@ Sensor:
     Description [string]("My solar panel sensor")
     GPS-position [string]("57.6378669 18.284855")
     CurrentValue
-        Value [number](24.0)
+        Value [number(depending on ValueType)](24.0)
         Time [date]("2014-12-24 18:23:20.212")
     PreviousValue
-        Value [number](24.3)
+        Value [number(depending on ValueType)](24.3)
         Time [date]("2014-12-24 18:23:20.212")
     MaxValue
-        Value [number](123.5)
+        Value [number(depending on ValueType)](123.5)
         Time [date]("2014-12-24 18:23:20.212")
     MinValue
-        Value [number](-55.0)
+        Value [number(depending on ValueType)](-55.0)
         Time [date]("2014-12-24 18:23:20.212")
     State [string]("connected"|"disconnected")
     SampleDelay [number](10000)
