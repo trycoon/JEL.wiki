@@ -8,28 +8,28 @@ G - a number corresponding to the port that the device is attached to.
 
 Sensor:
 
-    Id
-    Name
-    Description
-    GPS-position
+    Id [string]("1234567890")
+    Name [string]("solar1")
+    Description [string]("My solar panel sensor")
+    GPS-position [string]("57.6378669 18.284855")
     CurrentValue
-        Value
-        Time
-    LastValue
-        Value
-        Time
+        Value [number](24.0)
+        Time [date]("2014-12-24 18:23:20.212")
+    PreviousValue
+        Value [number](24.3)
+        Time [date]("2014-12-24 18:23:20.212")
     MaxValue
-        Value
-        Time
+        Value [number](123.5)
+        Time [date]("2014-12-24 18:23:20.212")
     MinValue
-        Value
-        Time
+        Value [number](-55.0)
+        Time [date]("2014-12-24 18:23:20.212")
     State [string]("connected"|"disconnected")
-    SampleDelay (ms)
+    SampleDelay [number](10000)
     Hardware
-        Id
-        VendorId
-        Port
+        Id [string]
+        VendorId [string]
+        Port [string] ("/dev/USB2"|"/dev/ttyS0"|..)
     ValueTransformation [string]("=i*0.5")
     ValueType [string]("number"|"string")
     SmallPresentation: [string]("text"|"gauge"|...)
@@ -39,16 +39,16 @@ Sensor:
 
 s_<sensorId>_2014-11-27:
 
-    Time
-    Value
+    Time [date]("18:23:20.212")
+    Value [number](24.0)
 
 
 EventLog
 
-    Type
-    Timestamp
-    Source
-    Event
+    Type [string]("auditing")
+    Timestamp [date]("2014-12-24 18:23:20.212")
+    Source [string]("auditing handler")
+    Event [string]("login")
 
 
 Build Stevenson screen:
