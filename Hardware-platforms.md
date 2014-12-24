@@ -5,6 +5,8 @@ _Different computers suitable for running JEL or parts of it. Add information an
 
 [Raspberry Pi](http://www.raspberrypi.org/)
 
+[Minibian - Raspberry distro](http://minibianpi.wordpress.com/)
+
 [Getting Started with Java® SE Embedded on the Raspberry Pi](http://www.oracle.com/technetwork/articles/java/raspberrypi-1704896.html)
 
 [Raspberry Pi I2C interface](http://www.dreamgreenhouse.com/features/rpi/I2C/index.php)
