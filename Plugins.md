@@ -1,22 +1,25 @@
 
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.swefilmer"
-       name="SweFilmer"
-       version="1.4"
-       provider-name="kokangit">
-  <requires>
-    <import addon="xbmc.python" version="2.1.0"/>
-  </requires>
-  <extension point="xbmc.python.pluginsource" library="default.py">
-        <provides>video</provides>
-  </extension>
-  <extension point="xbmc.addon.metadata">
-    <summary lang="en">Watch content from swefilmer.</summary>
-    <summary lang="sv">Titta på innehåll från swefilmer.</summary>
-    <description lang="en">With this addon you can stream content from swefilmer (www.swefilmer.com).</description>
-	<description lang="sv">Med denna addon kan du strömma innehåll från swefilmer (www.swefilmer.com).</description>
-    <platform>all</platform>
-    <website>https://github.com/kokangit/xbmc-swefilmer</website>
-    <source>https://github.com/kokangit/xbmc-swefilmer</source>
-  </extension>
-</addon>
+    <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+    <plugin id="plugin.adapter.1wire" name="1-Wire" version="1.0.0">
+        <authors>
+            <author email="trycoon@gmail.com">Henrik Östman</author>
+        </authors>
+        <company homepage="http://www.liquidbytes.se" email="info@liquidbytes.se>Liquidbytes.se</company>
+        <licenses>
+            <licence homepage="http://opensource.org/licenses/MIT">MIT</licence>
+        </licenses>
+        <summaries>
+            <summary lang="en">Adds support for 1-Wire devices.</summary>
+            <summary lang="sv">Ger stöd för 1-Wire enheter.</summary>
+        </summaries>
+        <descriptions>
+            <description lang="en">yadayada.</description>
+	    <description lang="sv">blabla.</description>
+        </descriptions>
+        <platform>all</platform>
+        <website>https://github.com/trycoon/JEL/plugins</website>
+        <source>https://github.com/trycoon/JEL/plugins</source>
+        <dependencies>
+            <dependency name="plugin.adapter.something" version="1.2.*"/>
+        </dependencies>
+    </plugin>
