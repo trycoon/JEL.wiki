@@ -1,4 +1,34 @@
 
+Users:
+
+    Id: string
+    Name: string
+    Description: string
+    Created: date
+    Disabled: boolean
+    Email: string
+    PasswordHash: string
+    LastLoggedIn: string
+    Locallity: string
+
+
+
+ACL_Roles: 
+
+    name: string
+    rights: ["read", "write"...]
+
+
+
+EventLog:
+
+    Type [string]("auditing")
+    Timestamp [date]("2014-12-24 18:23:20.212")
+    Source [string]("auditing handler")
+    Event [string]("login")
+
+
+
 Site:
 
     Id [string]("1234567890")
@@ -81,34 +111,6 @@ s_<sensorId>_2014-11-27:
     Time [date]("18:23:20.212")
     Value [number](24.0)
 
-
-
-ACL_Roles: 
-
-    name: string
-    rights: ["read", "write"...]
-
-
-
-Users:
-
-    Id: string
-    Name: string
-    Description: string
-    Created: date
-    Disabled: boolean
-    Email: string
-    PasswordHash: string
-    LastLoggedIn: string
-    Locallity: string
-
-
-EventLog:
-
-    Type [string]("auditing")
-    Timestamp [date]("2014-12-24 18:23:20.212")
-    Source [string]("auditing handler")
-    Event [string]("login")
 
 
 Build Stevenson screen:
