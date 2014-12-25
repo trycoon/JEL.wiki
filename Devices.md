@@ -82,10 +82,11 @@ s_<sensorId>_2014-11-27:
     Value [number](24.0)
 
 
+
 ACL_Roles: 
 
-   name: string
-   rights: ["read", "write"...]
+    name: string
+    rights: ["read", "write"...]
 
 
 
