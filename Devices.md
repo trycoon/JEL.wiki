@@ -38,6 +38,7 @@ s_<sensorId>_2014-11-27:
 
 
 Site:
+
     Id [string]("1234567890")
     Name [string]("solar1")
     Description [string]("My solar panel sensor")
