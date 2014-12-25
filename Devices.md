@@ -5,7 +5,10 @@ Site:
     Name [string]("solar1")
     Description [string]("My solar panel sensor")
     GPS-position [string]("57.6378669 18.284855")
-    ACL_Roles [string]("role1", "role2")
+    ACL_UserRoles [
+        userId:string
+        roles ["role1", "role2"]
+    ACL_Rights [string-array]("role1", "role2")
     PublicVisible [boolean]
     Sensors [
         Id [string]("1234567890")
@@ -32,7 +35,7 @@ Site:
             Port [string] ("/dev/USB2"|"/dev/ttyS0"|..)
         ValueTransformation [string]("=i*0.5")
         ValueType [string]("number"|"string")
-        ACL_Roles [string]("role1", "role2")
+        ACL_Rights [string]("role1", "role2")
         SmallPresentation: 
             Type [string]("text"|"gauge"|...)
             Settings
@@ -60,7 +63,7 @@ Site:
             VendorId [string]
             Port [string] ("/dev/USB2"|"/dev/ttyS0"|..)
         ValueType [string]("number"|"string")
-        ACL_Roles [string]("role1", "role2")
+        ACL_Rights [string]("role1", "role2")
         SmallPresentation: 
             Type [string]("text"|"switch"|...)
             Settings
@@ -77,6 +80,26 @@ s_<sensorId>_2014-11-27:
 
     Time [date]("18:23:20.212")
     Value [number](24.0)
+
+
+ACL_Roles: 
+
+   name: string
+   rights: ["read", "write"...]
+
+
+
+Users:
+
+    Id: string
+    Name: string
+    Description: string
+    Created: date
+    Disabled: boolean
+    Email: string
+    PasswordHash: string
+    LastLoggedIn: string
+    Locallity: string
 
 
 EventLog:
