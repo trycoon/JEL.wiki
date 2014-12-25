@@ -1,42 +1,4 @@
 
-Sensor:
-
-    Id [string]("1234567890")
-    Name [string]("solar1")
-    Description [string]("My solar panel sensor")
-    GPS-position [string]("57.6378669 18.284855")
-    CurrentValue
-        Value [number(depending on ValueType)](24.0)
-        Time [date]("2014-12-24 18:23:20.212")
-    PreviousValue
-        Value [number(depending on ValueType)](24.3)
-        Time [date]("2014-12-24 18:23:20.212")
-    MaxValue
-        Value [number(depending on ValueType)](123.5)
-        Time [date]("2014-12-24 18:23:20.212")
-    MinValue
-        Value [number(depending on ValueType)](-55.0)
-        Time [date]("2014-12-24 18:23:20.212")
-    State [string]("connected"|"disconnected")
-    SampleDelay [number](10000)
-    Hardware
-        Id [string]
-        VendorId [string]
-        Port [string] ("/dev/USB2"|"/dev/ttyS0"|..)
-    ValueTransformation [string]("=i*0.5")
-    ValueType [string]("number"|"string")
-    ACL_Roles [string]("role1", "role2")
-    SmallPresentation: [string]("text"|"gauge"|...)
-    MediumPresentation: [string]("text"|"gauge"|...)
-    LargePresentation: [string]("text"|"gauge"|...)
-
-
-s_<sensorId>_2014-11-27:
-
-    Time [date]("18:23:20.212")
-    Value [number](24.0)
-
-
 Site:
 
     Id [string]("1234567890")
@@ -45,9 +7,51 @@ Site:
     GPS-position [string]("57.6378669 18.284855")
     ACL_Roles [string]("role1", "role2")
     PublicVisible [boolean]
+    Sensors [
+        Id [string]("1234567890")
+        Name [string]("solar1")
+        Description [string]("My solar panel sensor")
+        GPS-position [string]("57.6378669 18.284855")
+        CurrentValue
+            Value [number(depending on ValueType)](24.0)
+            Time [date]("2014-12-24 18:23:20.212")
+        PreviousValue
+            Value [number(depending on ValueType)](24.3)
+            Time [date]("2014-12-24 18:23:20.212")
+        MaxValue
+            Value [number(depending on ValueType)](123.5)
+            Time [date]("2014-12-24 18:23:20.212")
+        MinValue
+            Value [number(depending on ValueType)](-55.0)
+            Time [date]("2014-12-24 18:23:20.212")
+        State [string]("connected"|"disconnected")
+        SampleDelay [number](10000)
+        Hardware
+            Id [string]
+            VendorId [string]
+            Port [string] ("/dev/USB2"|"/dev/ttyS0"|..)
+        ValueTransformation [string]("=i*0.5")
+        ValueType [string]("number"|"string")
+        ACL_Roles [string]("role1", "role2")
+        SmallPresentation: 
+            Type [string]("text"|"gauge"|...)
+            Settings
+        MediumPresentation:
+            Type [string]("text"|"gauge"|...)
+            Settings
+        LargePresentation:
+            Type [string]("text"|"gauge"|...)
+            Settings
+    ]
 
 
-EventLog
+s_<sensorId>_2014-11-27:
+
+    Time [date]("18:23:20.212")
+    Value [number](24.0)
+
+
+EventLog:
 
     Type [string]("auditing")
     Timestamp [date]("2014-12-24 18:23:20.212")
