@@ -43,6 +43,34 @@ Site:
             Type [string]("text"|"gauge"|...)
             Settings
     ]
+    Actuators [
+        Id [string]("1234567890")
+        Name [string]("motor1")
+        Description [string]("My solar panel pump")
+        GPS-position [string]("57.6378669 18.284855")
+        CurrentValue
+            Value [number(depending on ValueType)]("on")
+            Time [date]("2014-12-24 18:23:20.212")
+        PreviousValue
+            Value [number(depending on ValueType)]("off")
+            Time [date]("2014-12-24 18:23:20.212")
+        State [string]("connected"|"disconnected")
+        Hardware
+            Id [string]
+            VendorId [string]
+            Port [string] ("/dev/USB2"|"/dev/ttyS0"|..)
+        ValueType [string]("number"|"string")
+        ACL_Roles [string]("role1", "role2")
+        SmallPresentation: 
+            Type [string]("text"|"switch"|...)
+            Settings
+        MediumPresentation:
+            Type [string]("text"|"switch"|...)
+            Settings
+        LargePresentation:
+            Type [string]("text"|"switch"|...)
+            Settings
+    ]
 
 
 s_<sensorId>_2014-11-27:
