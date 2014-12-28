@@ -2,7 +2,9 @@
 Users:
 
     Id: string
-    Name: string
+    Username: string
+    Firstname: string
+    Lastname: string
     Description: string
     Created: date
     Disabled: boolean
