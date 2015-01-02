@@ -16,6 +16,8 @@
 ## Testing
 [Cucumber.js](http://flippinawesome.org/2014/01/27/bdd-in-javascript-with-cucumberjs)
 
+[selenium-webdriver-nodejs-tutorial](http://bites.goodeggs.com/posts/selenium-webdriver-nodejs-tutorial)
+
 [Nightmare - Highlevel PhantomJs support](http://www.nightmarejs.org/)
 
 ##Server
