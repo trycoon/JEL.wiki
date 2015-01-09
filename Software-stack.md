@@ -129,6 +129,8 @@ http://css-tricks.com/perfect-full-page-background-image/
 
 [Exempel på mätare](http://demos.kendoui.com/dataviz/dashboards/car-dashboard.html)
 
+[http://www.fusioncharts.com/charts/gauges/](Gauge - non-free, but for inspiration)
+
 [Sidr - jQuery plugin for creating side menus](http://www.berriart.com/sidr/)
 
 [D3 - Data-Driven Documents] (http://d3js.org/)
