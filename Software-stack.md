@@ -84,6 +84,10 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 ### Grunt
 [Grunt article](http://24ways.org/2013/grunt-is-not-weird-and-hard)
 
+### Ember.js
+
+[https://www.youtube.com/watch?v=1QHrlFlaXdI]
+
 ### Angular.js
 
 [Ionic Framework](http://ionicframework.com/)
