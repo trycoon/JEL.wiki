@@ -111,6 +111,9 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 [angular-vertxbus-adapter](https://github.com/knalli/angular-vertxbus/blob/master/src/angular-vertxbus-adapter.coffee)
 
 ### Visual
+
+[http://www.idangero.us/sliders/swiper](Swiper)
+
 [Javascript library that could be used for graphs, drawing and modeling. Based upon SVG and vector graphics.](http://raphaeljs.com/)
 
 [Chartist-chartlibrary](http://www.smashingmagazine.com/2014/12/16/chartist-js-open-source-library-responsive-charts/)
