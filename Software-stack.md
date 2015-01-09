@@ -86,7 +86,9 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 ### Ember.js
 
-[https://www.youtube.com/watch?v=1QHrlFlaXdI]
+[https://www.youtube.com/watch?v=1QHrlFlaXdI](Getting started video)
+
+[http://www.smashingmagazine.com/2013/11/07/an-in-depth-introduction-to-ember-js/](An In-Depth Introduction To Ember.js)
 
 ### Angular.js
 
