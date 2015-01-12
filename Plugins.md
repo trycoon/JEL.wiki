@@ -22,4 +22,5 @@
         <dependencies>
             <dependency name="plugin.adapter.something" version="1.2.*"/>
         </dependencies>
+        <main>se.liquidbytes.jel.plugin.adapter.1wire.class</main>
     </plugin>
