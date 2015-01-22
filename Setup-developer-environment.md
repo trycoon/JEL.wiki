@@ -40,6 +40,7 @@ git clone git://github.com/trycoon/JEL.git .
 1. Go to the App Store application and choose to install Xcode.
 2. xcode-select --install
 3. Install Java 8: http://www.mkyong.com/java/how-to-set-java_home-environment-variable-on-mac-os-x/
+3. export JAVA_HOME="`/usr/libexec/java_home -v '1.8*'`"
 4. Install [Homebrew](http://brew.sh/) 
 5. brew doctor
 6. brew update
