@@ -36,6 +36,9 @@ http://blog.thestateofme.com/2012/08/31/improving-automated-openelec-build/
 http://wiki.openelec.tv/index.php/Building_and_Installing_OpenELEC_for_Raspberry_Pi
 
 http://wiki.openelec.tv/index.php/Installing_OpenELEC_on_Raspberry_Pi
+
+[Console installation scripts](https://github.com/petrockblog/RetroPie-Setup/tree/master/scriptmodules)
+
 ***
 
 ### BeagleBone Black
