@@ -199,3 +199,7 @@ http://css-tricks.com/perfect-full-page-background-image/
 [Named function expressions demystified](http://kangax.github.com/nfe/)
 
 [Writing Fast, Memory-Efficient JavaScript](http://coding.smashingmagazine.com/2012/11/05/writing-fast-memory-efficient-javascript/)
+
+### Deployment
+
+Maybe should run as a [Snappy](http://telruptive.com/2014/12/09/snappy-ubuntu-for-business-people/)?
