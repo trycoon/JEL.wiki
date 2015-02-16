@@ -27,6 +27,8 @@ _Different computers suitable for running JEL or parts of it. Add information an
 
 [WiFi-plug, one of many, suitable for Raspberry Pi](http://www.dfrobot.com/index.php?route=product/product&path=48&product_id=1133#.U6inw3V_vNU)
 
+[installing-the-edimax-ew-7811un-usb-wifi](http://www.savagehomeautomation.com/projects/raspberry-pi-installing-the-edimax-ew-7811un-usb-wifi-adapte.html)
+
 [Swedish reseller of Abiowire](https://www.m.nu/abiowire-i2c-to-17-1wire-channels-with-rtc-clock-p-928.html)
 
 [www.savagehomeautomation.com](http://www.savagehomeautomation.com/)
