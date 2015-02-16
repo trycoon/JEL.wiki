@@ -29,6 +29,8 @@ _Different computers suitable for running JEL or parts of it. Add information an
 
 [Swedish reseller of Abiowire](https://www.m.nu/abiowire-i2c-to-17-1wire-channels-with-rtc-clock-p-928.html)
 
+[www.savagehomeautomation.com](http://www.savagehomeautomation.com/)
+
 #### Installing on Raspberry PI
 
 http://blog.thestateofme.com/2012/08/31/improving-automated-openelec-build/
