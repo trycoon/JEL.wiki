@@ -47,6 +47,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [http://code.google.com/p/avahi4j/](Java Avahi support)
 
+[Sunrise and sunset library](https://github.com/mikereedell/sunrisesunsetlib-java)
+
 ### REST API
 
 [How to build a REST-based API](http://publish.luisrei.com/articles/rest.html)
