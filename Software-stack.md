@@ -49,6 +49,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Sunrise and sunset library](https://github.com/mikereedell/sunrisesunsetlib-java)
 
+[jQuery for Java and other nice tools](http://jodd.org/)
+
 ### REST API
 
 [How to build a REST-based API](http://publish.luisrei.com/articles/rest.html)
