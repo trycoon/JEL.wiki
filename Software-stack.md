@@ -83,7 +83,7 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Can I use it? - What HTML5 features can we use safely today?](http://caniuse.com/)
 
-[Blocky, visuellt klient scriptspråk som genereras till javascript](http://code.google.com/p/blockly/wiki/LanguageGenerators)
+[Blocky, visuellt klient scriptspråk som genereras till javascript](https://developers.google.com/blockly/installation/overview)
 
 ### Grunt
 [Grunt article](http://24ways.org/2013/grunt-is-not-weird-and-hard)
