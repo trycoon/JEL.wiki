@@ -25,6 +25,8 @@
 
 [Elastic Search on Raspberry Pi](http://ghoumard.wordpress.com/2013/05/06/install-elasticsearch-on-rpi/)
 
+[Vert.x - working example of Vertx 3](https://github.com/aesteve/vertx-feeds)
+
 [Vert.x - Launcher](https://github.com/vert-x3/vertx-service-factory)
 
 [Vert.x - Metrics](https://github.com/vert-x3/vertx-metrics)
