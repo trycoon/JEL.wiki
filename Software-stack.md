@@ -35,8 +35,6 @@
 
 [Vert.x on Raspberry Pi, example #2](https://github.com/lhuet/vertx-domo-web)
 
-[Yoke - Express for Vert.x](http://pmlopes.github.io/yoke/)
-
 [Quartz Scheduler - could be used to schedule sampling of sensors.](http://quartz-scheduler.org/)
 
 http://www.9lessons.info/2011/07/login-with-google-account.html
@@ -78,6 +76,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 ##Client
 
 [MicroJS-A list of various javascript libraries](http://microjs.com/#)
+
+[Webjars, like bower but for Java](http://www.webjars.org/)
 
 ### Browser support
 
@@ -149,6 +149,10 @@ http://css-tricks.com/perfect-full-page-background-image/
 [Sigma.js - Graph-library](http://sigmajs.org)
 
 [Make all icons as a font, for performance and scalable display](http://icomoon.io/#home)
+
+[Foundation, Bootstrap alternativ](http://foundation.zurb.com/learn/features.html)
+
+[Kickstart-HTML, Bootstrap alternativ](http://www.99lime.com/elements/)
 
 [Bootstrap - Basic UI-style and components](http://twitter.github.com/bootstrap/)
 
