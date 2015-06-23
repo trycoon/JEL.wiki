@@ -79,6 +79,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Webjars, like bower but for Java](http://www.webjars.org/)
 
+[JSON Editor](https://github.com/jdorn/json-editor#custom-editor-interfaces)
+
 ### Browser support
 
 [HTML features supported by Chrome and other browsers](http://www.chromestatus.com/features)
