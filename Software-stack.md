@@ -128,6 +128,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 http://css-tricks.com/perfect-full-page-background-image/
 
+[Better select-boxes](https://select2.github.io/examples.html)
+
 [Spin.js - Spinner](http://fgnass.github.io/spin.js/)
 
 [Snap - Successor to raphael.js](http://snapsvg.io/)
