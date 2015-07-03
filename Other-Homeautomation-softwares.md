@@ -5,3 +5,5 @@ _For inspiration and integration._
 [openHAB Raspberry Pi section](https://code.google.com/p/openhab/wiki/HardwareFAQ)
 
 [Domoticz](http://www.domoticz.com/wiki/Main_Page)
+
+http://www.mysensors.org/about/network
