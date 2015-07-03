@@ -10,6 +10,7 @@ Users:
     Disabled: boolean
     Email: string
     PasswordHash: string
+    LostPasswordHash: string (public visibile in URLs and mails)
     LastLoggedIn: string
     Locallity: string
 
