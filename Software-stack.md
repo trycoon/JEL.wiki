@@ -200,6 +200,8 @@ http://css-tricks.com/perfect-full-page-background-image/
 
 [Intro.js - new features wizzard](http://usablica.github.io/intro.js/)
 
+[Stream.js, better alternative to Underscore?](https://github.com/winterbe/streamjs)
+
 [RequireJS - Dynamic load javascript dependencies](http://requirejs.org/)
 
 [l10n - Library for handeling internationalization] (https://github.com/eligrey/l10n.js/#readme)
