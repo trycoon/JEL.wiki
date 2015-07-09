@@ -53,9 +53,10 @@ _All sorts of devices and adapters we would like to support. Add information und
 
 [Lockitron API](https://api.lockitron.com/)
 
+[Dana lock, Z-wave and Bluetooth](http://www.danalock.com/)
 ***
 
-### Smart locks
+### Other Homeautomation
 
 [Garden automation](http://myplantlink.com/)
 
