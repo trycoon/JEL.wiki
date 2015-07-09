@@ -142,9 +142,17 @@ http://css-tricks.com/perfect-full-page-background-image/
 
 [Exempel på snyggt UI](http://demos.kendoui.com/dataviz/sparklines/index.html)
 
-[Exempel på mätare](http://demos.kendoui.com/dataviz/dashboards/car-dashboard.html)
+[Termometer](http://demos.telerik.com/kendo-ui/linear-gauge/index)
 
-[http://www.fusioncharts.com/charts/gauges/](Gauge - non-free, but for inspiration)
+[Termometer2](http://www.fusioncharts.com/charts/tem_17/)
+
+[LED-bar](http://www.fusioncharts.com/charts/led_13/)
+
+[Exempel på mätare](http://demos.telerik.com/kendo-ui/radial-gauge/car-dashboard)
+
+[Gauge - non-free, but for inspiration](http://www.fusioncharts.com/charts/gauges/)
+
+[Cylinder](http://www.fusioncharts.com/charts/cylinder_7/)
 
 [Sidr - jQuery plugin for creating side menus](http://www.berriart.com/sidr/)
 
