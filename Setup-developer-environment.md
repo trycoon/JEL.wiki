@@ -12,6 +12,7 @@ If you still want to use an texteditor, we recommend [Brackets](http://brackets.
 ### Ubuntu
 
 _Install Java 8_
+See https://launchpad.net/~webupd8team/+archive/ubuntu/java
 ```
 sudo apt-get update
 sudo apt-get install python-software-properties
