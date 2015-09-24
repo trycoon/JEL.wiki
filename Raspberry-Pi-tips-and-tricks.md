@@ -15,3 +15,15 @@
 6. Remember the new password;
 
 7. Remove the appended string in the “cmdfile.txt” file. Voila!
+
+### Get NTP running
+1. apt-get install ntpdate
+
+2. edit /etc, insert:
+
+( /etc/init.d/ntp stop
+until ping -nq -c3 8.8.8.8; do
+   echo "Waiting for network..."
+done
+ntpdate -s time.nist.gov
+/etc/init.d/ntp start )&
