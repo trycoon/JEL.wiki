@@ -19,7 +19,7 @@
 ### Get NTP running
 1. apt-get install ntpdate
 
-2. edit /etc, insert:
+2. edit /etc/rc.local, insert:
 
 ( /etc/init.d/ntp stop
 until ping -nq -c3 8.8.8.8; do
