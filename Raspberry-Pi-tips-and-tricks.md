@@ -27,3 +27,39 @@ until ping -nq -c3 8.8.8.8; do
 done
 ntpdate -s time.nist.gov
 /etc/init.d/ntp start )&
+
+### Install AbioWire+ (or other 1-wire adapters)
+
+[AbioWire+ manual](https://www.m.nu/pdf/AbioWire_Plus_um_en_us_2015_03_02.pdf) i found here.
+
+1. Comment out blacklisted device-drivers that we may need.
+`sudo nano /etc/modprobe.d/raspi-blacklist.conf`
+And make sure you comment out the line "blacklist i2c-bcm2708" so that it looks like
+`#blacklist i2c-bcm2708`
+
+2. Add i2c-dev to the end of /etc/modules file if it's not already listed.
+`sudo nano /etc/modules`
+Add these
+`i2c_dev`
+`i2c-bcm2708`
+
+3. Activate support for i2c in the kernel
+`sudo nano /boot/config.txt`
+Add these two lines at the bottom
+`dtparam=i2c1=on`
+`dtparam=i2c_arm=on`
+
+4. Reboot the system
+`sudo reboot`
+
+5. Install packages
+`sudo apt-get update`
+`sudo apt-get install i2c-tools owserver`
+(ignore any errors owserver might throw when trying to start.)
+
+6. Test i2c interface to see if we could detect the hardware
+`sudo i2cdetect -y 1`
+(it will show you a table of detected i2c-busses, if ALL are displaying "--" then no hardware was found)
+
+7. Edit OWFS config-file
+`sudo nano /etc/owfs.conf`
