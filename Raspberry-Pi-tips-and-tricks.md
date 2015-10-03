@@ -1,5 +1,12 @@
-### Installing Java 8
-[Installing Java 8 on Raspberry Pi](http://www.adafruit.com/blog/2014/03/28/how-to-install-oracle-jdk-8-on-raspberry-pi-piday-raspberrypi-raspberry_pi/)
+### Installing basic softwares
+
+1. `sudo apt-get update`
+
+2. `sudo apt-get upgrade`
+
+3. `sudo rpi-update`
+
+4. [Installing Java 8 on Raspberry Pi](http://www.adafruit.com/blog/2014/03/28/how-to-install-oracle-jdk-8-on-raspberry-pi-piday-raspberrypi-raspberry_pi/)
 
 ### Reset lost password
 1. Insert the card in your Mac SD card reader (must work on Window too);
@@ -17,7 +24,7 @@
 7. Remove the appended string in the “cmdfile.txt” file. Voila!
 
 ### Get NTP running
-1. apt-get install ntpdate
+1. `apt-get install ntpdate`
 
 2. edit /etc/rc.local, insert:
 
