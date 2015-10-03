@@ -30,13 +30,13 @@ ntpdate -s time.nist.gov
 
 ### Install AbioWire+ (or other 1-wire adapters)
 
-[AbioWire+ manual](https://www.m.nu/pdf/AbioWire_Plus_um_en_us_2015_03_02.pdf) i found here.
+[AbioWire+ manual](https://www.m.nu/pdf/AbioWire_Plus_um_en_us_2015_03_02.pdf) I found here.
 
-1. Comment out blacklisted device-drivers that we may need.
+1. Comment out blacklisted device-drivers that we need.
 
    `sudo nano /etc/modprobe.d/raspi-blacklist.conf`
 
-   And make sure you comment out the line "blacklist i2c-bcm2708" so that it looks like
+   And make sure you comment out the line "blacklist i2c-bcm2708" (if they exists) so that it looks like
 
    `#blacklist i2c-bcm2708`
 
