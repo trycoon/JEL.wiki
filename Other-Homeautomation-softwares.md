@@ -7,3 +7,5 @@ _For inspiration and integration._
 [Domoticz](http://www.domoticz.com/wiki/Main_Page)
 
 http://www.mysensors.org/about/network
+
+Z-wave inspiration: https://www.youtube.com/watch?v=0o5UsJbr6xs
