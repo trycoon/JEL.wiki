@@ -1,5 +1,7 @@
 _All sorts of devices and adapters we would like to support. Add information under each section._
 
+### Sonos
+[Speak phrases using Sonos](https://github.com/jishi/node-sonos-http-api/blob/master/lib/actions/say.js#L215)
 
 ### KNX
 [Wikipedia](http://en.wikipedia.org/wiki/KNX_(standard))
