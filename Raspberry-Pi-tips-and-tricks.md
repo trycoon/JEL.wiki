@@ -6,7 +6,25 @@
 
 3. `sudo rpi-update`
 
-4. [Installing Java 8 on Raspberry Pi](http://www.adafruit.com/blog/2014/03/28/how-to-install-oracle-jdk-8-on-raspberry-pi-piday-raspberrypi-raspberry_pi/)
+4. Installing Java 8 on Raspberry Pi:
+
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html, click the download button of Java Platform (JDK) 8. Click to Accept License Agreement, download jdk-8-linux-arm-vfp-hflt.tar.gz for Linux ARM v6/v7 Hard Float ABI.
+
+
+Log-in Raspberry Pi, enter the command to extract jdk-8-linux-arm-vfp-hflt.tar.gz to /opt directory.
+$ sudo tar zxvf jdk-8-linux-arm-vfp-hflt.tar.gz -C /opt
+
+Set default java and javac to the new installed jdk8.
+$ sudo update-alternatives --install /usr/bin/javac javac /opt/jdk1.8.0/bin/javac 1
+$ sudo update-alternatives --install /usr/bin/java java /opt/jdk1.8.0/bin/java 1
+
+$ sudo update-alternatives --config javac
+$ sudo update-alternatives --config java
+
+After all, verify with the commands with -verion option.
+$ java -version
+$ javac -version
+
 
 ### Reset lost password
 1. Insert the card in your Mac SD card reader (must work on Window too);
