@@ -12,18 +12,19 @@ http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.h
 
 
 Log-in Raspberry Pi, enter the command to extract jdk-8-linux-arm-vfp-hflt.tar.gz to /opt directory.
-$ sudo tar zxvf jdk-8-linux-arm-vfp-hflt.tar.gz -C /opt
+`$ sudo tar zxvf jdk-8-linux-arm-vfp-hflt.tar.gz -C /opt`
 
 Set default java and javac to the new installed jdk8.
-$ sudo update-alternatives --install /usr/bin/javac javac /opt/jdk1.8.0/bin/javac 1
-$ sudo update-alternatives --install /usr/bin/java java /opt/jdk1.8.0/bin/java 1
 
-$ sudo update-alternatives --config javac
-$ sudo update-alternatives --config java
+`$ sudo update-alternatives --install /usr/bin/javac javac /opt/jdk1.8.0/bin/javac 1
+$ sudo update-alternatives --install /usr/bin/java java /opt/jdk1.8.0/bin/java 1`
+
+`$ sudo update-alternatives --config javac
+$ sudo update-alternatives --config java`
 
 After all, verify with the commands with -verion option.
-$ java -version
-$ javac -version
+`$ java -version
+$ javac -version`
 
 
 ### Reset lost password
