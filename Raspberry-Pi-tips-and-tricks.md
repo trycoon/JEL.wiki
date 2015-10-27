@@ -27,6 +27,17 @@ After all, verify with the commands with -verion option.
 $ javac -version`
 
 
+Add these two lines last in .bashrc
+
+export JAVA_HOME="/opt/jdk1.8.0_65"
+
+export PATH=$PATH:$JAVA_HOME/bin
+
+And this line in /etc/environment
+
+export JAVA_HOME="/opt/jdk1.8.0_65"
+
+
 ### Reset lost password
 1. Insert the card in your Mac SD card reader (must work on Window too);
 
