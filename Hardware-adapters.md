@@ -49,6 +49,7 @@ _All sorts of devices and adapters we would like to support. Add information und
 
 [http://www.maximintegrated.com/en/app-notes/index.mvp/id/148](Guidelines for Reliable Long Line 1-Wire Networks)
 
+[1-wire homeautomation using Raspberry](http://www.astounding.org.uk/ian/raspi-1wire/index.html)
 ***
 
 ### Smart locks
