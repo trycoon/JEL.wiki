@@ -53,6 +53,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [jQuery for Java and other nice tools](http://jodd.org/)
 
+|Rolling/moving average calculation](https://www.elastic.co/guide/en/elasticsearch/reference/master/search-aggregations-pipeline-movavg-aggregation.html#search-aggregations-pipeline-movavg-aggregation)
+
 ### REST API
 
 [How to build a REST-based API](http://publish.luisrei.com/articles/rest.html)
