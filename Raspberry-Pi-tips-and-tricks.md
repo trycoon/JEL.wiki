@@ -121,3 +121,8 @@ ntpdate -s time.nist.gov
 ### Rasperberry pi Wifi
 
 http://www.pihlgren.se/raspberrypi-wifi.php
+
+## Disable HDMI and Composite out to save ~20 mA power
+
+/opt/vc/bin/tvservice -off
+
