@@ -117,3 +117,7 @@ ntpdate -s time.nist.gov
    `sudo nano /etc/owfs.conf` (TODO: add more info here!)
 
 8. Check that owserver is listening on port: sudo netstat -tulpn |grep owserver
+
+### Rasperberry pi Wifi
+
+http://www.pihlgren.se/raspberrypi-wifi.php
