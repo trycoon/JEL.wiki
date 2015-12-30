@@ -1,17 +1,16 @@
 <i>This page contains the birds view of the current technology stack that JEL is based upon.</i>
 
 ## Codingstyle
-[Google styleguide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)
 
-[JSHint](http://www.jshint.com/)
+[https://github.com/airbnb/javascript](Javascript)
 
-[Google JSDoc](https://developers.google.com/closure/compiler/docs/js-for-compiler)
+[https://github.com/airbnb/javascript/tree/master/react](React.js)
+
+[https://github.com/eslint/eslint](eslint)
 
 ## Deployment
 
 [FPM - Multiple package builder](https://github.com/jordansissel/fpm)
-
-[Maven example](https://github.com/ciber/alfresco-js-batch-executer/blob/master/pom.xml)
 
 ## Testing
 [Cucumber.js](http://flippinawesome.org/2014/01/27/bdd-in-javascript-with-cucumberjs)
@@ -96,31 +95,9 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 ### Grunt
 [Grunt article](http://24ways.org/2013/grunt-is-not-weird-and-hard)
 
-### Ember.js
+### React.js
 
-[https://www.youtube.com/watch?v=1QHrlFlaXdI](Getting started video)
-
-[http://www.smashingmagazine.com/2013/11/07/an-in-depth-introduction-to-ember-js/](An In-Depth Introduction To Ember.js)
-
-### Angular.js
-
-[Ionic Framework](http://ionicframework.com/)
-
-[AngularJS Tutorial: Learn to Build Modern Web Apps](http://www.thinkster.io/pick/GUIDJbpIie/angularjs-tutorial-learn-to-build-modern-web-apps?utm_source=javascriptweekly&utm_medium=email#item-521e45b3fe0324d46b00005d)
-
-[Learn angularjs, 5 examples](http://tutorialzine.com/2013/08/learn-angularjs-5-examples/?utm_source=javascriptweekly&utm_medium=email)
-
-[The Angular way - Best practises](http://flippinawesome.org/2013/09/03/the-angular-way/?utm_source=javascriptweekly&utm_medium=email)
-
-[Mock backend on Angular.js](http://www.opensourceconnections.com/2013/09/16/prototype-angular-uis-without-a-backend/?utm_source=javascriptweekly&utm_medium=email)
-
-[Logging to console](http://www.webdeveasy.com/service-providers-in-angularjs-and-logger-implementation)
-
-[angular-d3-svg](http://alexandros.resin.io/angular-d3-svg)
-
-[n3-charts](http://n3-charts.github.io/line-chart)
-
-[angular-vertxbus-adapter](https://github.com/knalli/angular-vertxbus/blob/master/src/angular-vertxbus-adapter.coffee)
+[http://winterbe.com/posts/2015/02/16/isomorphic-react-webapps-on-the-jvm/](React using Java)
 
 ### Visual
 
