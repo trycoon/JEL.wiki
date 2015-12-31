@@ -9,3 +9,5 @@ _For inspiration and integration._
 http://www.mysensors.org/about/network
 
 Z-wave inspiration: https://www.youtube.com/watch?v=0o5UsJbr6xs
+
+Lots of information: http://openenergymonitor.org/emon/buildingblocks/DS18B20-temperature-sensing (checkout the links to the right)
