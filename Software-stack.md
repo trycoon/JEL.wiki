@@ -46,7 +46,11 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [GreenMail - Java library for sending and receiving mail. Send mail from JEL or allow JEL receive command by email. Vertx-mail should possible be used.](http://www.icegreen.com/greenmail/)
 
-[http://code.google.com/p/avahi4j/](Java Avahi support)
+[Avahi introduction and Java client](http://www.win.tue.nl/~johanl/educ/IoT-Course/mDNS-SD%20Tutorial.pdf)
+
+[Java Avahi support](http://code.google.com/p/avahi4j/)
+
+[DNS library for Java](http://www.dnsjava.org/)
 
 [Sunrise and sunset library](https://github.com/mikereedell/sunrisesunsetlib-java)
 
