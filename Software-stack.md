@@ -56,6 +56,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Sunrise and sunset library](https://github.com/mikereedell/sunrisesunsetlib-java)
 
+[Weather forcast api](http://www.programmableweb.com/news/top-weather-apis-depth-comparison/analysis/2015/01/12)
+
 [jQuery for Java and other nice tools](http://jodd.org/)
 
 [Rolling/moving average calculation](https://www.elastic.co/guide/en/elasticsearch/reference/master/search-aggregations-pipeline-movavg-aggregation.html#search-aggregations-pipeline-movavg-aggregation)
