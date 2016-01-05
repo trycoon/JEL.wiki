@@ -50,6 +50,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Java Avahi support](http://code.google.com/p/avahi4j/)
 
+[uPnp - automatic portmapper](http://4thline.org/projects/cling/support/manual/cling-support-manual.html#section.PortMapping)
+
 [DNS library for Java](http://www.dnsjava.org/)
 
 [Sunrise and sunset library](https://github.com/mikereedell/sunrisesunsetlib-java)
