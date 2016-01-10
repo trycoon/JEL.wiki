@@ -52,12 +52,11 @@ _All sorts of devices and adapters we would like to support. Add information und
 
 [1-wire examples #2(swedish)](http://blogg.sundhult.com/1-wirenatverk/1-wirereferens/)
 
-[http://www.maximintegrated.com/en/app-notes/index.mvp/id/148](Guidelines for Reliable Long Line 1-Wire Networks)
+[Guidelines for Reliable Long Line 1-Wire Networks](http://www.maximintegrated.com/en/app-notes/index.mvp/id/148)
 
 [1-wire homeautomation using Raspberry](http://www.astounding.org.uk/ian/raspi-1wire/index.html)
 
-If 1-wire devices are being listed several times with the same ID and inode-number, try changing owfs.conf to this: server: device = /dev/i2c-1
-#server: i2c = ALL:ALL 
+[1-wire compatible chips](http://brain4home.eu/node/1)
 
 ***
 
