@@ -12,6 +12,11 @@
 
 [FPM - Multiple package builder](https://github.com/jordansissel/fpm)
 
+[Systemd description - for running the JEL daemon](https://www.digitalocean.com/community/tutorials/how-to-configure-a-linux-service-to-start-automatically-after-a-crash-or-reboot-part-2-reference)
+
+[Systemd crasch restart - restarting JEL when it crasches](https://www.digitalocean.com/community/tutorials/how-to-configure-a-linux-service-to-start-automatically-after-a-crash-or-reboot-part-1-practical-examples)
+
+[Systemd - understanding-systemd-units-and-unit-files](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files)
 ## Testing
 [Cucumber.js](http://flippinawesome.org/2014/01/27/bdd-in-javascript-with-cucumberjs)
 
