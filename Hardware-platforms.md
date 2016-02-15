@@ -48,7 +48,10 @@ http://wiki.openelec.tv/index.php/Installing_OpenELEC_on_Raspberry_Pi
 ### BeagleBone Black
 [BeagleBone Black](http://beagleboard.org/Products/BeagleBone%20Black)
 
+***
 
+### ODROID-XU4 - värdig utmanare till Raspberry pi 2
+[ODROID-XU4](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G143452239825)
 ***
 
 ### UDOO
