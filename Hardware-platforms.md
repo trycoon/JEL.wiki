@@ -1,5 +1,6 @@
 _Different computers suitable for running JEL or parts of it. Add information and links to homepages, blogs, forums and more under each section._
 
+[Online PCB and Schema CAD-program](https://easyeda.com/)
 
 ### Raspberry Pi
 
