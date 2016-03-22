@@ -43,12 +43,14 @@ http://wiki.openelec.tv/index.php/Building_and_Installing_OpenELEC_for_Raspberry
 http://wiki.openelec.tv/index.php/Installing_OpenELEC_on_Raspberry_Pi
 
 [Console installation scripts](https://github.com/petrockblog/RetroPie-Setup/tree/master/scriptmodules)
+***
 
+### Alternative to Raspberry Pi 3
+[Pine 64](http://techworld.idg.se/2.2524/1.653243/pine-64-raspberry-pi)
 ***
 
 ### BeagleBone Black
 [BeagleBone Black](http://beagleboard.org/Products/BeagleBone%20Black)
-
 ***
 
 ### ODROID-XU4 - värdig utmanare till Raspberry pi 2
