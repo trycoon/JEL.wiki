@@ -135,7 +135,7 @@ http://css-tricks.com/perfect-full-page-background-image/
 
 [http://sindro.me/t/speedometer/speedometer.html](Speedometer using canvas)
 
-[Nice looking canvas gauges](http://www.wwvalue.com/web-design/jquery/pure-javascript-and-html5-canvas-gauge-canvgauge.html)
+[Nice looking canvas gauges](https://github.com/Mikhus/canv-gauge)
 
 [Exempel på snyggt UI](http://demos.kendoui.com/dataviz/sparklines/index.html)
 
