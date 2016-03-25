@@ -107,6 +107,9 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Blocky, visuellt klient scriptspråk som genereras till javascript](https://developers.google.com/blockly/installation/overview)
 
+### Async, Babel, and other nice ES7 stuff
+[Async and Babel](https://www.youtube.com/watch?v=QtgR94Q2pt4)
+
 ### Grunt
 [Grunt article](http://24ways.org/2013/grunt-is-not-weird-and-hard)
 
