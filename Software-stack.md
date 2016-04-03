@@ -73,6 +73,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [How to build a REST-based API](http://publish.luisrei.com/articles/rest.html)
 
+[Versioning REST web services](http://barelyenough.org/blog/2008/05/versioning-rest-web-services/)
+
 [RESTful services in Vert.X](https://github.com/sha1n/juitar-vertx-jersey-2#readme)
 
 [Apigee Console - Create and test your own API, and others](https://apigee.com/console)
