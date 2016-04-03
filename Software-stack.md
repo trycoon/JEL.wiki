@@ -127,6 +127,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Chartist-chartlibrary](http://www.smashingmagazine.com/2014/12/16/chartist-js-open-source-library-responsive-charts/)
 
+[Joyride - application walkthrough](http://zurb.com/playground/jquery-joyride-feature-tour-plugin)
+
 http://css-tricks.com/perfect-full-page-background-image/
 
 [Better select-boxes](https://select2.github.io/examples.html)
