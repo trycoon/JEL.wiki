@@ -32,7 +32,6 @@ Run ```source /etc/environment```
 
 Test with ```echo $JAVA_HOME```
 
-
 _Various softwares_
 ```
 sudo apt-get install git-core curl build-essential openssl libssl-dev nodejs ruby ruby-dev
