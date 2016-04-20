@@ -23,8 +23,10 @@ sudo apt-get install oracle-java8-installer
 ```
 
 Setup JAVA_HOME by editing /etc/environment, and add:
-```JAVA_HOME=/usr/lib/jvm/java-8-oracle
-JDK_HOME=/usr/lib/jvm/java-8-oracle```
+```
+JAVA_HOME=/usr/lib/jvm/java-8-oracle
+JDK_HOME=/usr/lib/jvm/java-8-oracle
+```
 
 Run ```source /etc/environment```
 Test with ```echo $JAVA_HOME```
