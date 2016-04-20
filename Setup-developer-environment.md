@@ -29,6 +29,7 @@ JDK_HOME=/usr/lib/jvm/java-8-oracle
 ```
 
 Run ```source /etc/environment```
+
 Test with ```echo $JAVA_HOME```
 
 _Various softwares_
