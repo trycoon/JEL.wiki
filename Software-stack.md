@@ -16,7 +16,11 @@
 
 [Systemd crasch restart - restarting JEL when it crasches](https://www.digitalocean.com/community/tutorials/how-to-configure-a-linux-service-to-start-automatically-after-a-crash-or-reboot-part-1-practical-examples)
 
-[Systemd - understanding-systemd-units-and-unit-files](https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files)
+[Systemd - understanding-systemd-units-and-unit-files]
+
+(http://www.getpostman.com/docs/integrating_with_jenkins)[Run Postman tests in Jenkins]
+
+(https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files)
 ## Testing
 [Cucumber.js](http://flippinawesome.org/2014/01/27/bdd-in-javascript-with-cucumberjs)
 
