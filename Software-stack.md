@@ -105,6 +105,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [JSON Editor](https://github.com/jdorn/json-editor#custom-editor-interfaces)
 
+[Handlebars i18n support](http://jknack.github.io/handlebars.java/i18n.html)
+
 ### Browser support
 
 [HTML features supported by Chrome and other browsers](http://www.chromestatus.com/features)
