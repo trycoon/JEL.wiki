@@ -11,6 +11,9 @@ _All sorts of devices and adapters we would like to support. Add information und
 ### Thread
 [Thread homepage](http://threadgroup.org/)
 
+### JenNet-IP
+[JenNet-IP](https://www.youtube.com/watch?v=aAovHxG8ui0&feature=player_embedded)
+
 ### KNX
 [Wikipedia](http://en.wikipedia.org/wiki/KNX_(standard))
 
