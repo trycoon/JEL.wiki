@@ -8,6 +8,9 @@ _All sorts of devices and adapters we would like to support. Add information und
 
 [Fronius inverters - push service](http://www.fronius.com/cps/rde/xbcr/SID-0267033C-31942008/fronius_international/42_0410_2152_402156_snapshot.pdf)
 
+### Thread
+[Thread homepage](http://threadgroup.org/)
+
 ### KNX
 [Wikipedia](http://en.wikipedia.org/wiki/KNX_(standard))
 
