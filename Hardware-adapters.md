@@ -3,6 +3,10 @@ _All sorts of devices and adapters we would like to support. Add information und
 ### Sonos
 [Speak phrases using Sonos](https://github.com/jishi/node-sonos-http-api/blob/master/lib/actions/say.js#L215)
 
+### MySensors
+[MySensors - Arduino based meshnetwork of sensors](https://www.mysensors.org/about/)
+[Example videos](https://www.mysensors.org/about/videos)
+
 ### Dlinkhome
 [DSP-W215](https://www.kjell.com/se/sortiment/el-verktyg/smarta-hem/mydlink-home/d-link-wifi-fjarrstrombrytare-for-mydlink-home-p50470)
 
