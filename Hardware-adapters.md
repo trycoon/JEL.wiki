@@ -3,6 +3,9 @@ _All sorts of devices and adapters we would like to support. Add information und
 ### Sonos
 [Speak phrases using Sonos](https://github.com/jishi/node-sonos-http-api/blob/master/lib/actions/say.js#L215)
 
+### Dlinkhome
+[DSP-W215](https://www.kjell.com/se/sortiment/el-verktyg/smarta-hem/mydlink-home/d-link-wifi-fjarrstrombrytare-for-mydlink-home-p50470)
+
 ### Fronius inverters
 [Fronius inverters API](http://www.fronius.com/cps/rde/xbcr/SID-0267033C-31942008/fronius_international/42_0410_2012_318486_snapshot.pdf)
 
