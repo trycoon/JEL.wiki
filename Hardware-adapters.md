@@ -7,6 +7,10 @@ _All sorts of devices and adapters we would like to support. Add information und
 [MySensors - Arduino based meshnetwork of sensors](https://www.mysensors.org/about/)
 [Example videos](https://www.mysensors.org/about/videos)
 
+## NodeMCU
+[NodeMCU - Onchip computer with Node.js support and Wifi](http://www.nodemcu.com/index_en.html)
+[Buy one](https://www.m.nu/wemos-mini-nodemcu-esp8266-development-board-p-2698.html)
+
 ### Dlinkhome
 [DSP-W215](https://www.kjell.com/se/sortiment/el-verktyg/smarta-hem/mydlink-home/d-link-wifi-fjarrstrombrytare-for-mydlink-home-p50470)
 
