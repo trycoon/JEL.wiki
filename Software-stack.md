@@ -22,6 +22,9 @@
 
 (https://www.digitalocean.com/community/tutorials/understanding-systemd-units-and-unit-files)
 ## Testing
+
+[Coverage test, kolla i denna POM hur de gjort](https://github.com/gchauvet/vertx-async/blob/master/pom.xml)
+
 [Cucumber.js](http://flippinawesome.org/2014/01/27/bdd-in-javascript-with-cucumberjs)
 
 [selenium-webdriver-nodejs-tutorial](http://bites.goodeggs.com/posts/selenium-webdriver-nodejs-tutorial)
