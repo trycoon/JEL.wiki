@@ -102,6 +102,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 ##Client
 
+[Pnotify](https://sciactive.github.io/pnotify/)
+
 [MicroJS-A list of various javascript libraries](http://microjs.com/#)
 
 [Webjars, like bower but for Java](http://www.webjars.org/)
