@@ -154,4 +154,6 @@ $ sudo apt-get update -t testing owserver ow-shell
 
 [OSH Park - PCB manufacturer](https://www.oshpark.com/)
 
+[Tayda Electronics-shop components](http://www.taydaelectronics.com/)
+
 [Good advices on the road, when ordering hardware components on the net](http://www.startupbros.com/how-to-avoid-scams-middle-men-and-fraud-on-alibaba/)
