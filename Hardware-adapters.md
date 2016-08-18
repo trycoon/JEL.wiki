@@ -142,6 +142,10 @@ $ sudo apt-get update -t testing owserver ow-shell
 
 [5v dc/dc converter, nice LM7805 replacer](http://www.tracopower.com/fileadmin/medien/dokumente/pdf/datasheets/tsr1.pdf)
 
+[Easy EDA - Online electric CAD and PCB order](https://easyeda.com/)
+
+[TinkerCAD - Online 3D printer CAD](https://www.tinkercad.com/)
+
 [Eagle PCB CAD](http://www.cadsoftusa.com/download-eagle/?language=en)
 
 [KiCAD](http://www.kicad-pcb.org/display/KICAD/KiCad+EDA+Software+Suite)
