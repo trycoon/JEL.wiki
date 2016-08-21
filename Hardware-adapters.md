@@ -157,3 +157,5 @@ $ sudo apt-get update -t testing owserver ow-shell
 [Tayda Electronics-shop components](http://www.taydaelectronics.com/)
 
 [Good advices on the road, when ordering hardware components on the net](http://www.startupbros.com/how-to-avoid-scams-middle-men-and-fraud-on-alibaba/)
+
+[Mailbox sensor](http://borngeek.net/Projects/attiny85-mailbox-sensor)
