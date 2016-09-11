@@ -64,6 +64,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [uPnp - automatic portmapper](http://4thline.org/projects/cling/support/manual/cling-support-manual.html#section.PortMapping)
 
+[PID - controller](https://github.com/wilberforce/pid-controller?files=1)
+
 [DNS library for Java](http://www.dnsjava.org/)
 
 [Sunrise and sunset library](https://github.com/mikereedell/sunrisesunsetlib-java)
