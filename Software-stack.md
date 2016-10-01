@@ -34,8 +34,6 @@
 ##Server
 [OrientDB - Document based NoSQL database for Java](https://github.com/nuvolabase/orientdb/wiki)
 
-[Elastic Search on Raspberry Pi](http://ghoumard.wordpress.com/2013/05/06/install-elasticsearch-on-rpi/)
-
 [CPU load example with Vert.x on Raspberry Pi](http://vertx.io/blog/vert-x3-web-easy-as-pi/index.html)
 
 [Vert.x - working example of Vertx 3](https://github.com/aesteve/vertx-feeds)
@@ -100,6 +98,7 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [PayPal HATEOAS, self describing REST-API](https://developer.paypal.com/webapps/developer/docs/integration/direct/paypal-rest-payment-hateoas-links/)
 
+[MQTT-support](https://github.com/vert-x3/vertx-mqtt-server)
 
 
 ##Client
