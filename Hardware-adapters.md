@@ -59,6 +59,8 @@ _All sorts of devices and adapters we would like to support. Add information und
 
 [Wikipedia](http://en.wikipedia.org/wiki/1-Wire)
 
+https://github.com/orgua/OneWireHub
+
 [1-wire CAT5 cable example](http://www.dreamgreenhouse.com/designs/automation/1wire/index.php)
 
 [Maxim 1-wire API for Java](http://www.maximintegrated.com/products/ibutton/software/1wire/1wire_api.cfm)
