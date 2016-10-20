@@ -14,4 +14,6 @@ Lots of information: http://openenergymonitor.org/emon/buildingblocks/DS18B20-te
 
 https://nathan.chantrell.net/home-automation/
 
+http://fhem.de/forum_22336.jpg
+
 
