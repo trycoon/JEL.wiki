@@ -78,6 +78,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 ### REST API
 
+[Vertx API Proxy](https://github.com/leosilvadev/brandenburg/wiki)
+
 [How to build a REST-based API](http://publish.luisrei.com/articles/rest.html)
 
 [Versioning REST web services](http://barelyenough.org/blog/2008/05/versioning-rest-web-services/)
