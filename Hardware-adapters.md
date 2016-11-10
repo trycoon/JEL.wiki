@@ -76,6 +76,8 @@ https://github.com/orgua/OneWireHub
 [1-wire homeautomation using Raspberry](http://www.astounding.org.uk/ian/raspi-1wire/index.html)
 
 [1-wire compatible chips](http://brain4home.eu/node/1)
+ 
+[UniPi - 1-Wire products](http://unipi.technology/shop/)
 
 Installing owfs on Raspbian:
 '
