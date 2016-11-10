@@ -248,3 +248,7 @@ http://css-tricks.com/perfect-full-page-background-image/
 Maybe should run as a [Snappy](http://telruptive.com/2014/12/09/snappy-ubuntu-for-business-people/)?
 
 Make sure to add user to the dialout-group to be able to talk to the hardware without being root: sudo adduser <username> dialout
+
+### Other
+
+[Nordpool prices](https://github.com/kipe/nordpool)
