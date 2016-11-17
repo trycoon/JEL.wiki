@@ -41,6 +41,11 @@ _All sorts of devices and adapters we would like to support. Add information und
 
 ***
 
+### Telldus
+[Kom igång guide för API](http://sharepoint.larssiden.se/smart-and-telldus/)
+
+***
+
 ### EnOcean
 [Wikipedia](http://en.wikipedia.org/wiki/EnOcean)
 
