@@ -1,5 +1,8 @@
 _All sorts of devices and adapters we would like to support. Add information under each section._
 
+### Voice control
+http://www.makeuseof.com/tag/control-android-device-entirely-voice/
+
 ### Sonos
 [Speak phrases using Sonos](https://github.com/jishi/node-sonos-http-api/blob/master/lib/actions/say.js#L215)
 
