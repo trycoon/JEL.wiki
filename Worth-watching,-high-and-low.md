@@ -5,3 +5,5 @@
 [Homescreen and splash](https://www.youtube.com/watch?v=0O0QwqSf6nA&index=4&list=PLNYkxOF6rcIDfz8XEA3loxY32tYh7CI3m)
 
 [Ivona-Text to speech](https://www.ivona.com/)
+
+[Etcher-burn SD images](https://etcher.io/)
