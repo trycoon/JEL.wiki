@@ -6,4 +6,6 @@
 
 [Ivona-Text to speech](https://www.ivona.com/)
 
+[Amazon Poly text-to-speech](https://medium.com/@anaptfox/getting-started-with-amazon-polly-using-node-js-345e84dbd23d)
+
 [Etcher-burn SD images](https://etcher.io/)
