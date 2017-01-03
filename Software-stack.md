@@ -117,6 +117,8 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [Handlebars i18n support](http://jknack.github.io/handlebars.java/i18n.html)
 
+[Fontawesome, suitable fonts](http://fontawesome.io/icons/#new)
+
 ### Browser support
 
 [HTML features supported by Chrome and other browsers](http://www.chromestatus.com/features)
