@@ -6,6 +6,9 @@ http://www.makeuseof.com/tag/control-android-device-entirely-voice/
 ### Sonos
 [Speak phrases using Sonos](https://github.com/jishi/node-sonos-http-api/blob/master/lib/actions/say.js#L215)
 
+### Voice control
+[Jasper.io](http://jasperproject.github.io/)
+
 ### MySensors
 [MySensors - Arduino based meshnetwork of sensors](https://www.mysensors.org/about/)
 [Example videos](https://www.mysensors.org/about/videos)
