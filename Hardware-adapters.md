@@ -147,6 +147,8 @@ $ sudo apt-get update -t testing owserver ow-shell
 
 [http://futurlec.com/SMD_Adapters.shtml](SMD-Adapters)
 
+[fritzing - model Arduino projects, schematics and PCB](http://fritzing.org/download/)
+
 [RXTX - Java library for communicating with serialports](https://github.com/rxtx/rxtx)
 
 [Java Simple Serial Connector](https://github.com/scream3r/java-simple-serial-connector)
