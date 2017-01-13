@@ -16,6 +16,10 @@
 
 [Systemd crasch restart - restarting JEL when it crasches](https://www.digitalocean.com/community/tutorials/how-to-configure-a-linux-service-to-start-automatically-after-a-crash-or-reboot-part-1-practical-examples)
 
+[AeroGear Unified Push Server, Open Source push notification server. Docker-file](https://hub.docker.com/r/jboss/aerogear-simplepush-server/)
+
+[OneSignal - Commercial, but Free, push notification service. Vert.x client](https://github.com/jklingsporn/vertx-push)
+
 [Systemd - understanding-systemd-units-and-unit-files]
 
 (http://www.getpostman.com/docs/integrating_with_jenkins)[Run Postman tests in Jenkins]
