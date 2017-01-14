@@ -49,6 +49,8 @@ http://wiki.openelec.tv/index.php/Installing_OpenELEC_on_Raspberry_Pi
 [Pine 64](http://techworld.idg.se/2.2524/1.653243/pine-64-raspberry-pi)
 ***
 
+[C.H.I.P](https://docs.getchip.com/chip.html)
+
 ### BeagleBone Black
 [BeagleBone Black](http://beagleboard.org/Products/BeagleBone%20Black)
 ***
