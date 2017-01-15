@@ -27,15 +27,26 @@ After all, verify with the commands with -verion option.
 $ javac -version`
 
 
-Add these two lines last in .bashrc
-
-export JAVA_HOME="/opt/jdk1.8.0_65"
+Add this line last in .bashrc
 
 export PATH=$PATH:$JAVA_HOME/bin
 
 And this line in /etc/environment
 
 export JAVA_HOME="/opt/jdk1.8.0_65"
+
+### Installing OpenJDK 8 instead of Oracle version
+echo "deb http://ftp.debian.org/debian jessie-backports main" >> /etc/apt/sources.list 
+
+gpg --keyserver pgpkeys.mit.edu --recv-key 8B48AD6246925553
+
+gpg -a --export 8B48AD6246925553 | sudo apt-key add -
+
+gpg --keyserver pgpkeys.mit.edu --recv-key 7638D0442B90D010
+
+gpg -a --export 7638D0442B90D010 | sudo apt-key add -
+
+apt-get -t jessie-backports install openjdk-8-jre-headless
 
 
 ### Reset lost password
