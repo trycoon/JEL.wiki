@@ -145,7 +145,7 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [http://www.idangero.us/sliders/swiper](Swiper)
 
-[Javascript library that could be used for graphs, drawing and modeling. Based upon SVG and vector graphics.](http://raphaeljs.com/)
+[Graphics.js - Javascript library that could be used for graphs, drawing and modeling. Based upon SVG and vector graphics.](https://www.sitepoint.com/introducing-graphicsjs-a-powerful-lightweight-graphics-library)
 
 [Chartist-chartlibrary](http://www.smashingmagazine.com/2014/12/16/chartist-js-open-source-library-responsive-charts/)
 
