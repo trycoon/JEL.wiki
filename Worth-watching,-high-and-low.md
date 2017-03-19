@@ -9,3 +9,5 @@
 [Amazon Poly text-to-speech](https://medium.com/@anaptfox/getting-started-with-amazon-polly-using-node-js-345e84dbd23d)
 
 [Etcher-burn SD images](https://etcher.io/)
+
+[ICA API för affärer, inköp, och recept](https://github.com/svendahlstrand/ica-api/blob/master/api-referens.md)
