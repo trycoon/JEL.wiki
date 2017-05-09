@@ -108,6 +108,7 @@ http://stackoverflow.com/questions/9566988/java-example-how-to-login-with-facebo
 
 [MQTT-support](https://github.com/vert-x3/vertx-mqtt-server)
 
+[CoAP low level protocol](http://coap.technology/)
 
 ##Client
 
