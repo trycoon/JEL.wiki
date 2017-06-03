@@ -14,6 +14,12 @@ _All sorts of devices and adapters we would like to support. Add information und
 ### Voice control
 http://www.makeuseof.com/tag/control-android-device-entirely-voice/
 
+[Mycroft](https://mycroft.ai/get-mycroft/)
+
+[Google Voice Kit](https://github.com/google/aiyprojects-raspbian)
+
+[Jarvis](https://github.com/alexylem/jarvis)
+
 ### Sonos
 [Speak phrases using Sonos](https://github.com/jishi/node-sonos-http-api/blob/master/lib/actions/say.js#L215)
 
