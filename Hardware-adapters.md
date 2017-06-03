@@ -1,5 +1,16 @@
 _All sorts of devices and adapters we would like to support. Add information under each section._
 
+### Sonoff (ESP8266 based IOT devices)
+[Homepage/store](http://sonoff.itead.cc/en/)
+
+[Flashing own firmware(disable Internet access)](http://blog.nanl.de/2017/05/sonota-flashing-itead-sonoff-devices-via-original-ota-mechanism/)
+
+[Custom Sonoff firmware](https://github.com/arendst/Sonoff-Tasmota)
+
+[Sonoff OTA flasher](https://github.com/mirko/SonOTA)
+
+[SSLsplit used for man-in-the-middleattachs and sniffing SSL traffic](https://www.roe.ch/SSLsplit)
+
 ### Voice control
 http://www.makeuseof.com/tag/control-android-device-entirely-voice/
 
