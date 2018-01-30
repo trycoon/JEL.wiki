@@ -178,6 +178,8 @@ $ sudo apt-get update -t testing owserver ow-shell
 
 [Easy EDA - Online electric CAD and PCB order](https://easyeda.com/)
 
+[JLC PCB](https://jlcpcb.com/quote)
+
 [TinkerCAD - Online 3D printer CAD](https://www.tinkercad.com/)
 
 [Eagle PCB CAD](http://www.cadsoftusa.com/download-eagle/?language=en)
