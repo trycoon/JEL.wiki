@@ -62,6 +62,8 @@ http://www.makeuseof.com/tag/control-android-device-entirely-voice/
 ### Z-Wave
 [Kompatibilitetsguide Z-Wave](http://wiki.m.nu/index.php/Kompatibilitetsguide_Z-Wave)
 
+[Z-wave över IP, med hjälp av UZB Bridge controller](https://github.com/zwaveiot/zwaveip-java)
+
 ***
 
 ### Telldus
